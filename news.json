@@ -1,1 +1,593 @@
-{"updated":"2026-11-27T00:00:00.000Z","sources":[],"items":[]}
+{
+ "updated": "2026-11-26T21:53:36.141Z",
+ "sources": [
+  {
+   "name": "RBI",
+   "ok": 2,
+   "fail": 0,
+   "items": 81
+  },
+  {
+   "name": "Bloomberg",
+   "ok": 1,
+   "fail": 0,
+   "items": 81
+  },
+  {
+   "name": "Yahoo Finance",
+   "ok": 1,
+   "fail": 1,
+   "items": 32
+  },
+  {
+   "name": "Moneycontrol",
+   "ok": 2,
+   "fail": 0,
+   "items": 32
+  },
+  {
+   "name": "Mint",
+   "ok": 2,
+   "fail": 0,
+   "items": 81
+  },
+  {
+   "name": "Finshots",
+   "ok": 1,
+   "fail": 0,
+   "items": 32
+  },
+  {
+   "name": "Wider web",
+   "ok": 3,
+   "fail": 0,
+   "items": 145
+  }
+ ],
+ "items": [
+  {
+   "t": "Mahindra Finance Rules Out Gold Loan Acquisitions",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFRGcl9MY3AwWFdHVHpDYUxLelJqSERyLXk4YzRhTm1qX05IVW5RTFItTmk1NmwxMFN1UkU1MFlHdmpQN3loT195WHQ3VFpBdDEtLTFfanlhaHJMSVBtQmJ4SGJ0QmJRNE5VSUo0OTBPdDBaZl9mal9zQlBBcnN6dHBhMVdCTzM0QXlfSVZuYU55Y0VnVEtmTg?oc=5",
+   "d": 1795518581000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "Mahindra Finance denies report of scouting gold loan firms for acquisition",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWpsSHhUM0RiSG5rak44MG5qWmJxYmx0TEVOVkdTcXJnMF9HOE5wOHUyakJHNTBNRTNOWGUxaWlxVTd2YUVRTmZVcEwxbzY5bzFMX21MTVVxaFMzeDBGTTl2VTlmNkNNTGhMMUg0LTYzc19NSEpyY0xYMnFqcjlxR0RIZ0dubVMzT1RDaklnaFk4dEgtSWhkWUxYQUhzUi05TnBhdW5SX1pGTi1RS2JWN1A4RWNUdUpIQjVrZkFMVnoyeENnQ0lILVpIQUp0YW9N0gHWAUFVX3lxTE9Nd2VOaDdHSERqYllBeEFleno2RUduUHpoLWdMY0tLT2xsaWNyT05oQm1iQW41bXB1Wm5tYkhkZFBxLWpmSkdaeXRqZ2U5Vjl4SEFRc1N0enBrdHg0SjJSRlFhck03ZUlleHlZbWtwWUZNM1FmZFI0ekdhWFBxd3FpZUFENnBKQVZPd09nQXBZQUZMQ2Rra3c3RTg3SjZQVGtjZkFmd0x3RDZwQjFqYmpKUEdydDN5RkdLTWJndE16Ym50V3FpWUlwQzZ4eWtUc2dNbVpmdVE?oc=5",
+   "d": 1795506974000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mahindra Finance denies report on gold loan acquisition plans",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOUhEOW1tSHVpdW1wckdHRXdiZzhQTmI3RC1CMUFiRjd6X0REOGdHOTFmOGRYQ1JQejdqWVpOX1FjVXZDWHFueTBwMHZpdkxmTDVTTmdjZDl5U29zNk00RUk2cE14WkF2YUcwbmxZNFl0VW91TUlUUHJtaGIyLWFNWEt1RDNVTmlzWHRnWWNfLXZHQzlnYlFiNmtSTHAyRnFDdW1ZY3p6LU5CNV9wZVVJ?oc=5",
+   "d": 1795503288000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "gold loan acquisition plans",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EbC1tTVhWWlBvME14TEVRU0lrdUgxajV0QWVodGpCMWEyLXQyS3h1UUE5TkxzN2loc3Y1cmoyMmVjRFBtUUlxZlBkX3BuaTh0LW4wM2wtSFJnNnV1OGNHc2lEekZHdw?oc=5",
+   "d": 1795500362000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mahindra Finance Puts Gold Loan Acquisition Rumours To Rest, Calls Reports Baseless",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVRHSTVBcFc5dXdhQktlb04wRGRjZkdmME8wb3Zkc1d3REJsM3I1TGowcko4aEgyVXdWWkhZSVU5dG4xdzIyZ3JxX3BiSkdGSDlDU1N0bGpRbFh2SzVWVEROdUoyM0tyUWllUUI3RWZyOEJhUjQ2TmdEekNRZWZ1WU5BSl9tMlJwNlBiejRrVTNwU2o4QmdJSmxNejBJVmVsWnQzOGU2ODlQZG1XNEV2QjV5bjBKU2V4bVNHV1duY0rSAcYBQVVfeXFMUDJxWVJBbHlxY09BTnE3TDRBVDVqcHp0NC1IYjFKcGFIc1U2MlhJVFRWVjFIQUFTTDBHM0ZLbVpRMXgzTmVOTi05N0tUWWhwaGc3T21vN0lDdWROXzB2S2lZelkzUzU4MmZPZ3Q0Nm5SRmFISkV6RVNNbkEzVElKT2k1eldtcGt5NEdyTmFnNXBMVVdWeV9hNUNoblJ4enowbUFONzJMejJST3dNaHpTcjFnTTJOanM1c1I5VUlxMVZxdU5mTGtB?oc=5",
+   "d": 1795499838000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Gold Loan Acquisition की खबर पर Mahindra Finance का बड़ा बयान, रिपोर्ट को बताया गलत",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTE1R2RxVVVsWDQwNENBeDNoSTBfeFU2Y1dGbmxleDBUVWtDNUtldW1HdDVoVnRNNHBxMlhxRXhBdDNudGpsN3N0WjVuLWdYRC14WklSMVU5M1ZmT05FZ004N0FMV19YNkkyVWNrT2xpd2VqNlpUMWw3WUVyT20wWUd2dkNfS3pWcXRSXzhCOA?oc=5",
+   "d": 1795497717000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mahindra Finance States Gold Loan Acquisition Report Is Unfounded",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUk3M2pkelAtcldnWFRBTEIyVE42STFxTF9CVmNja1hvdTVIN2tsYTJCQnpUcGY4X1BJWGtnZUJfTDE3VEpKVDU0S2NWamR1enhmVDBXNVExT3FBMGZuai1vTXh6OFpzaWE0WmxPZDBGNzJWM1dWLVNZTWVyTWotVDhuLUF1VWNCRXBkeUhWQk5NS1BhNmtBMkhDNkppaDZfM3hwdVRZb1Nrd1JRdktPbmJMTmd5cGpCZkFQWHM3dUJxbHhXb2pkM3hSZVp4WmZL?oc=5",
+   "d": 1795444771000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Vista Confirms ACEP Microfinance Acquisition, but Ownership Changes in Cameroon Remain Unclear",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeWVSSHl5Z256LWdNOTg2S1I5ejNqcHpuZmMxUnB3a05LNVNLTzJwOWROVzBzR3ZJOVdFbDVVN3lIXzMyNFFENFlmMFRXb193aERCM2pxVWtBLVY0OHFOU29Db1gtcHlONE9hbzZabUtWNzFIQkhpMzlMQk9fQnNDeHJmdHlLRERzZHNqajV4VjFGMl9XZEd2X0pSR3Btd2ltcEFOSDgxWXFEVG84M09SalFHcmhVT0ZIWGhLcmNFUzJrNHFMZnJ0YnpwZkp3R0Rhak1ncE9GN2JlNzZCM2hSUQ?oc=5",
+   "d": 1794584191000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "VEON’s Mobilink Microfinance Bank Signs Share Purchase Agreement for 82.5% Stake in Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY3F3RU1MZWFQaWl6LXVnak9pNEh6dkNHV2l3VEhERjV1MUR3azFTV1ZPaVVIbWxCQzhDN2ZYc0xhNWZqRDJvTWVRUkIwVE5sVzM1aXVGUTFzR2lfNjlOSUJKOGt5NExDYWdzMlNpRnUwOE9kUVE0S0tOalJDblhDMVVCNkxxMEtWV255eVpVMEstRDd0V0RZQ3ZZUGE0eVoyamJXNVZBTGNONVpIY2lLQmk2VWU4YVkzdS05UDgxdHJ3dTFfTXpxVExGUjVrMVBSYzVTdEQ2OGNNcTRUblZvUXN3?oc=5",
+   "d": 1794556800000,
+   "s": "Yahoo Finance",
+   "c": "Stake deal",
+   "x": ""
+  },
+  {
+   "t": "VEON’s Mobilink Bank Signs Agreement to Acquire 82.5% of Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOE1oc1ZxTEtqYTQ4UTliRXFsYkxxMFZ4eUpiUGxTZWJTeHJLdFZmNHMxWU1lUmZZbWdTRDNUeHdtWDNWNVFVdnN1S0dQTkVjYVY5a1puelVGTzA3N3lYOVVnejNVLXRaUFVrZ2ktNFV6WF9ONk1uSHR2VE53OHBaZzZDTTRXQ0xBYmY4LTBxSF90a29GclZDejZuT1Bja1hEUldxdGtua0hZOENLd1RKRnItMmVQNW1ELWNoZTc4VQ?oc=5",
+   "d": 1794544800000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "NBFC Merger Approved Despite Loan Portfolio and Valuation Concerns: NCLT Mumbai",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFJSRHlfSC02SWJPV3dTY2xPcVpOd2J1b2ZMSFQ5VjllSDBOVDJ6M3ZFeng5VTB5VDlnc2ZSSkZmWGRtMEdZWnh4bE5kYUtRb0E0M19LRFZGT0xudHd6QmFERDEwX1lYdGZ1aXd1YkMtWDFzYnRyaXBDcUpxMjViWW5QOTI0VHhLb21LVTdFYnM5dTVJSnJiNEtLOXlPM0V5R0ZTeg?oc=5",
+   "d": 1793865600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "NDL Ventures Limited gets NCLT approval for NBFC merger",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNzBNRmE2RjBlSTdjNmNDYzdvU01tZmxUZVF6VXEwV3p2aHptX1VkcFRSN01qZ3ZGM3VrZVA3LW5WdVkwUlBWa1BwY3IwbTRuZHVZSnQyVS1icExOYWNnMEhRcFAzbGlwSVl5UU1pVk5pb09haG5qLWhXVUE1ZjM0clhiQmZmR084TEFuLTNOZ1FjOTBEZEFraG1zeFNVMVdaZGpFdnpHb1pnS05nOEIyUkhMM0pjTVUxQlE?oc=5",
+   "d": 1793860862000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI Update - Requirement For Obtaining Prior Approval Of RBI In Cases Of Acquisition Or Transfer Of Control Of Non-Banking Financial Companies",
+   "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQaGtJZUxlYmJud1otOE01T2tzWXRyWjlWdWhJZDdrWjhleTB1anlHRVhxa2RjR1ZpRjIwaW5zbHc2Q1VrUDRtV3FPVzdvak5Kb2JwVG9oLUVqaFkwaW5MM05tT3owa25PRnJBWElvZ01wMUdjcHliQnoxRGMySmNIeGNOLUpQckUzbndlZGdZT1poVkFZclBUZmZNR1h2R1JaaW9ZNUxreG9vdDZxVktBUWxOOEhMUlRmcWZwRGJaZjNCUUx4aVpKNVNBUXFtMlhnT3ROZVJLSFVla0RzR1djSFZMRzAtbnFNdXJWcjJadWVXNmc0blZ6b1NjXzlnZG0zZkstUUFVbjBmX0Z6U1IyTWlNZF9zSjZNbmF0Tm5BZHd0Ry1xWHFPblNqdE0?oc=5",
+   "d": 1793348752000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Premji Invest, Norwest back Vegafin’s NBFC acquisition",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnlLTU5PdHBCa21ya3d6d1J6eTJmdmtrbUZabFh2UkZDY1BRSjRGbWFTc0l3d3Q5dHRiT3VaZ0ZuaTBNZjFkZVYtbkc2Q3BsSlZnUlVOV2NYdXdha2pMV1lVb2RyX05qZElDX3VGSzZ5dUJGZGU3ZmhxUTVFNS1TNEZzWdIBiwFBVV95cUxOSmJRX1ZrN0JJWW9mUFBrR1JNTDhjWGkxUzYwWlZNc1RKUWRrOVRXT0Z3S2JHTHR3Z2JpTXN5UXNscE9TSkdnd2w3aWxuVmN4RkQ0NjFoSGt6RU9ET29TNllBSWJHYkU3SXRfei1iWHJuTkxaeDhaYjFINWZuTFhNMlZSQ0EyY3Z3UDlR?oc=5",
+   "d": 1792566000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "CCI Approves Merger Of Indiabulls Housing Finance Limited And Indiabulls Commercial Credit Limited Into Lakshmi Vilas Bank Limited",
+   "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOdFI1SWJybDBOWWE5cjktdGF6eGFITnlTZjZPRExsazFNOUhTcmNFUmhpVE5uZTNNb1N3TmNCV2VnUDluMHk3WkNVcnNlVW90bmtadUpDUXdmZzRKbGUyazBpUFNCSE9xVXJUNndUSGxJUVBWSmg0RF83ajV5RThYRnc2enJFN1FBYVJUSm83MGs3OXVMVW5rM0hkem5Fd0lMa1RDbXl3ajZOdEk3NTJoaHpmRWw1SUI4NVIxQndwWXJ2OGVwYV9hVktTVXNFYXFQZGY5VDdJdXdkSjlZS2xiekZ3RldLVk5fMnBvejNUT0h2akQxNmVrYmR5ZUtzN05tYXFBMTNNWHlza3IyOFJRUUlPVHU5Z2Qxa01xV1p2djJJV09ndnVB?oc=5",
+   "d": 1791468866000,
+   "s": "Yahoo Finance",
+   "c": "Merger / integration",
+   "x": ""
+  },
+  {
+   "t": "Noel Tata Countermove, Tata Sons NBFC Status Merger Plan and RBI Listing Row - India Today",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTDNqTjlJRFNudWFGemRRaDZ2ZTZKN09Gcm5WX2ZiX3l5cDdpOHZiSVFIMTljV0l6eXdGX3lSU1pSS1ZINldhRENldFVfdmhiZ3ZCUURpVTZzaDFnYUp2cFRvcWVISGRPLXVVdlVZRW9ZWWxkTk5pZ21LY0FXUno0My1iQTgzZ3dlYlRLa1J1aFI3b3FuNTJPQy13M1FGVzVkZEcwbml3QVkzR3ZlZnRKQlBNQWFpVDh4Vmx0cm5GWEFBbTBtdkx5aFRXbHRZaFdSeE1z0gHYAUFVX3lxTE5Xbk4tWDdleW5KcnlYWC1jX29fT1ZVN25XRFNYTjZpUjlvcnJPdEx0OWo4NjF0dzBlX2JwcHZ4Z0pZYTN1VkhTcHlUcmtqRVpTWVVuSHVDYm9kQzBacklna0h2NDVnNW1HR3F3Tlc2SDVncVJKczQ2UDF5Mjh3aHdGYll0a2paS3JTb0s3OW1tYmZBT29kWTMzVFdCdHpUQkFWbmIydG9iZ1JNY0ttNG9qcng0MTJxTG1oZm15a0pPNk9GVHpscGhlcnpJNW11MUY3THRMbTByTg?oc=5",
+   "d": 1790578800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Tata Trusts propose merging 2 firms with Tata Sons to avoid RBI listing mandate",
+   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZDVwc1JpWklxYjgtalJYWTh5bHpmM2ZnT0doWHNISVdoOEprQ21CMGliMWtRSU41LXJHWTdkUDJRa1Z2U1YzLVB4TWI2M2xrN2J2ZnVoMEs1ZTQzUFlBTXdTTGs4cEpqTkxnRHpfQUFsZFJFY210bnJfWGlGX19zMmpRSGZDcW14M01nZlRZM2FrWnVNTUJWcVRISDBGU1phMWtNRWJxWHV4VUF6WU1RT3NpOFI2UlhuVHVFOVZaaHJ3QVBsbHN4TXRIUXlzQUlUYnJOWXRuN1VkUHhoQVdWZ2NpT0V4dm1IS0VZZWVEYzgxZ2x1TERkejlIMXpCaVpoV2Y2ZNIBigJBVV95cUxOeTBKWVgxamxSUlFHRTRkYmR6Q09CVlYyc1RzOUdzM0FaeTBBRk9GQWRqbTVuTTE3RkQzSVZuNVFCaVlfM1J6VnE4ZEVjS0VwbGQxRkZndkRIV04tdUJpTDlDYy1MSEJlUW8wdWNPS2ZlaDNCM2dkVDM0dlNRTEpoaTJyaE5UeGo5UkZLS0dWRFY1Qm1hbUdmS3NHXzlCVVB2SDhuVlYwRVBhay14WlRQMnNfWTlmdXBEUjRuRFFoZ0FjOHZtMmxTUDY3YWExTThRZlYyM1BrYXhZbnRyQk05amQzVFpMaW4xZHNGU1BhQ3hpa0xZM0ItR0tWSVhIZ1RRSnVyUFREODNSUQ?oc=5",
+   "d": 1790578800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Tata Trusts propose merger plan for Tata Sons; say NBFC, CIC rules won’t apply to new entity",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ1kxZ0owUGxucjQxLUwwNU5vaXo3c1VpcGU2T3FuN1hkemsxdS1jamJpcWtzNjFmSlJlUlNNazhGenRrbllCUjVIRktKMHFnWlNTa3VqWXdsOHFlNTVuUW9HbFpEVDJ1SzVVVjhvYVJXdHZCelVXMHpWTXVLQV85Xy0xbzRkTVIwYl9Pemt2T3BsV1VPaDlZU3dQdjZLOFk1NmhEMUdOeHg1R0lxWDRaUE4wT2E3MDJpNGF0NE1Mc09QdUVldHpPNlVtaXhYaHFFMEF5WnRDbzFVRWNyWFpNYzhrMzZLU2tNM3RqaNIB8wFBVV95cUxPSjRRbU9ZQjlSTFN0M09qWnRmLUZZd2NnemxHbTNsdGpmLW5ieWwtTzZuWFZiRFZWUkRSZEg4Wi1HWTFSN25rMmZMTzBYSjhveHBQNVlzdldmdmJORy1qUFljVUhXbWxzZFI1Q1ZSTHlrQ3FlUHNoNUxXLUI5RnVSa0VmY1dtNmh3Z01hQ2phbktpZDRJYThaQmdIR05wXzRZdWZIc05NdW1obHgyV1ZVWVNHejA2emlKTWtrZi1ZRmdQb1RCeHkxc0FpY0NSOTN1YWRBeXFJbWdTRDVzdjNtMG4tM0pyUVJWd3BHRk4xTVBDUHc?oc=5",
+   "d": 1790578800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI Repudiates The First Ever Merger Attempt Between The Bank And A NBFC",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbEZGdHZtUnhZNW9yNi1LZEFrLUp4clRlUFUzTlBwX1o2eVVtNUlMVU0ycmdYckFFSkE4NGtqZG0xOHozX1V0Nml3UFNnV0VjdWxEYTNBTk9jdVg5bnd5MHdBdjVJT1FxYUpJWDB4LWthOHlac1BHTXhSdU9YTnJTNTdIekk2aUIxSU5Xd0pPWmR2R1lUSmppai1DRmRJMFhOY2dveGt0Ymd5aU9ZVDIxVEpOb19zelcybzZ5V250djdIZ2syQTBMa2NOLVc5VUJGdGc?oc=5",
+   "d": 1789826899000,
+   "s": "Yahoo Finance",
+   "c": "Merger / integration",
+   "x": ""
+  },
+  {
+   "t": "Mobilink extends timeline for Apna Microfinance acquisition",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHF6Ul90R1h3VldmeTdTYmtsZlEyWGE0c0ZNV1ZNNlZVd3BNQXJubklzRkN3NXBHc0RrVGRXbkpCa2tMQ3hSZzJtdEdqY3Q5Rm56YmhadXVWU2dUSlEyU1VfR0ZZR1hQSXhfaVIzaWRvNkJ1WWtFR3VzLUprZ0pHWGhHWWUyaU5LZzRBdFhpeHE0UTh3bWItczdSU0ZhY2ZOTFl5WTNncGZkbnlJY0VZNGtyMWlnUjBWUkMtcDZB?oc=5",
+   "d": 1788764400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Muthoot Finance approves Muthoot Money merger to create larger gold loan business",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVUJaR0FBNFphdzZVVUJIZEVCX3B2WWp1Nk5mcWNpNFRvdjFRVWlpYk5ENl9EQVhZaFhacEFIVTBrYm9KMDlZbHdxQnBYZzVNTkJ3dEN6dGVXeGJhUTVJUkNLT2taX3Y4MkIyb3MzR0N2bUtQZnd2WDZiVnFwNlRQeXlGWGY4T3llYTE5NEE1SUwySjZaZThHdUF2LUpuUXFVZGJmVjdLdmpWRUtWeDNqc1I3X3NHbGR2ZTJqQ0dPUkZjejF4dTl5QTAzeElXa256WWNQSmFOWGRieV9FUWlpZnVxdTBNQ3pkeFltMENQWDFkZ9IB9wFBVV95cUxNUG5rU01DOXVZaUJPeFpWTW92SmRISDVKZm5GSnNoekNfU0xpMjlhc01NQmFFby1iQ1RSSHFNTmdLYV9lWlpnZDQ4Ry0wUEN4TkZxZ1BPX0xXRkZUSEJUY01NMXZxUmNodmQtdnQ5MjlHUzFrRjY1dG4tV1pmTVVnNFFWQlpCMzR2NThlUUJoT1A2ZlFJOE51SmFJTnU0ZElWMVEwaU1zRVJZSDhZLVdBbGdya0JxLXRjVXI3UEhtT1RFcWZwS0N3OEYydl9YZERqZVFFTjFSUGpqZ1RGdlAybWpscWQ2UUxnRGRZbVR1ZlE3VWQybFE4?oc=5",
+   "d": 1788159600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Pahal Financial in talks to acquire PE-backed troubled NBFC",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQTZHaXJTbmphbXN2dXVuV2hpQkhHU3U0M1pNR2V2TXdWZnJHTzdrMGVTSVpndURjTFZhVHlvT1lqOGIzdkVtYUtadm82UFZHSHctLWFjSTVBSzFZQzRSZ2QzX0c2Y0MxZU1QMzUtb2NxcU5FVElnYk8yWEtPblNVb0o5RkczSXczV0ww0gGTAUFVX3lxTFBNZEdHczdjVW9jMUJITWFWQnVFRzBKVHVJNWZOTDRlSXpZaG5mcmo5V0FGZWNmOEgwYmhMdE81RlE4NFZKTHFnRk9HeE1HUnZmTTZhWWNDUEk1ZHVmZUZRekZZSTZLTjBlVUpmZXdqTGp2TkVBSEZoT2FuOVV2YThmYkt6dkJhVlpiSkJhZm5wQXRRcw?oc=5",
+   "d": 1786950000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "PTCL Clarifies Microfinance Acquisition Talks",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2FQY295SFBsRzhpNVN4T2Fjd2R6a1V2QmRrazFGY0JsQlhCVlZERzlxZGF5ZjU0OEZtNGVXS0t5V3NQaTB4N1RaQnVxWFNGcHZZUGJCVVFadGVVRmVHRlpkak16LV9PT0RHZ1VSZE4xN1Fka3NqaVFPMmZINUFFc19NcUxHamk30gGOAUFVX3lxTE1HUEhhV2dUeVNUSERhRmY3UGMyWWc1MUpFQVhzbF9SOUwtZjRIazMtQnN5NEQtV3hOd0F2bkJjd2FNYVZ4WG52TTNsVk5qOFhTdDZwYS12OUtLcHNfRFByRlNkZXVJR05Wb2FyalF6UnJWbHpMMnZPMjNTdXVud1Y0YTRzd3lGX20zVWVva3c?oc=5",
+   "d": 1786345200000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "NBFC's Pending Amalgamation Application Not Enough To Claim It Meets NOF Requirement: Calcutta High Court",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalVJVFZlNHI1V2J3aE9qbE1qbEJoXzd3TU1kMkdmNC1uMnpydHE5MmplOWxWcmYtbng3cmFmbEdVOHhJWWpxY0FyRlh5THpKaW9zS3p3MGpIQWFJSmgyWmJKN3k1T2twX2FxYzdXM3dSdDQ0SjZxYVFER0RzU0dUMlhPbjJCU3pQT2FySlJPamVXMGVpVlhfOU9YNTZNMDduMUZ6bzdmYndZWDFFekVsSjRpcEx6R1VxbDRWRmc3Qm96c0tHUzJqdmFBOTR4TzFHVUhlR24yT09NQVhXQ0hQU1hyQUzSAeoBQVVfeXFMTVNFd1ptcDV5MDVTcWs1NEdDMnlRSlpRbWc2bTJ1U251MFFFdi1OeU1GdjBKdVNRWTlQUFZiNnhPcXJmM09NbV9mRUZ4MzlZSmRVWW1zM3kwa3Ywc21jQzY4ZzZIM1FpWmRYZnY5TC1ZVlRVb200Z2FLakZXMm9UenYzYXQyandIWHliYXo2S3pjTnROeFF5ajVQOGNaNlowb1ZkaWhyZmc1aW1qMlRYOXBJZC1ZSXdyYVBLR0RteVAxSGdqemdWbHBTeDBTenIxNVE4SzRCSlpKekp3anNUTjBJbGVhRTRueFpn?oc=5",
+   "d": 1786258800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mahindra Finance Board Approves Merger With Subsidiary Mahindra Rural Housing Finance",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmRqdUQ5dG03cUJHVnduakFDVGU1UFlqTmJjcXVjUThaLWlMUzh1YmpHUTJrNVNPMk9tWDdwd2J0bDVHUDFXdlp3NFVZdkdNa1dDSDJGUVNzZVh4Ti1mY2VlejktS2RSTUUyeS1UdXpfWDNER3dyVXk1cnFKUjhxbTV1LVdabE1QckUwXzdIZmNGWTE5NUFBTUphblF4NDRidFVfMjRvXzQzcjNjRXNyNGRUZXdCU3hRdzhLN1RRVTRfdw?oc=5",
+   "d": 1785913200000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Godrej to acquire Kanakadurga Finance’s gold loan business",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JX3p1SndxRHhqbEdNQXVERGRvc19rV3lCWWljcTZxZFE2Z1RDckFVVlNBOG5TREtOTFA0R21IN3FNeUwtV0ZfSS1jWjRBamZ0ZmV4Nm5USGNURlpOYzR5R0RXdWo?oc=5",
+   "d": 1785394800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Godrej Capital eyes personal loans segment after gold loans business acquisition, says CEO Manish Shah",
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZUtidGU2Q0xSQ0FnXzBWajU1cC01SUVwUkNKbDNNQ0hDRm1EWWc5UGp6cXNzU0FXSGxSSW9UUDM2SWNXVnduMEg2d1NiZHlQNzYzNkNwNm42VTBBcEZHSlFsTkVvaERDS3ljMXRWblY0Q2hwLTJHMVdCdms5cDN4aEdFVlhrUlg4ZTNMUVBac1dGaG14OF9CY1NUcXl2T2w4WmNMWHJQRFBaTTJyaHRjVVNoVmU5bzVSUlc3dzBVbDJTdHo3SjdaTFNZZU0yWGE3UDRIc3ZBUThERFdhLUIyV1ZuMkNUa2FFMDBaUTVsRS1najBQcENF0gH8AUFVX3lxTE4weHhybTRrS0NVYnNOQTU2TGpiaW5pNFBlVjRycUxJalhuNndBeGlyaThhMEM5Ukk2Rk9pYjZsRFVBUEJzY0RPcU1OR1hudzF3UUx0Q1p0aWFGQlFFeVFTM3pBVnlrN1hWRDFZUVlpTFRhY0R0RlMzRUw3Sm9SRlpUOUxSOXNWTDZaNWNvajdZUGlEWFEwZ2ItYU9OdWRQaDF6S2lHTFRBcTJuak5KQ1NCc0xVS0N6NnJ0eW9TajUyb1c1UXJoanh5WFg0WWZXN21Kc29DYjFUWU1tSy11TXhFQ2otb2xaSXVMZHU0cklRUTc3WDQ5cldSSHBuTQ?oc=5",
+   "d": 1784876400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Godrej Capital enters gold loan business with acquisition of Kanakadurga Finance's portfolio",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVHhSTUhpbzlhcWtIcW9ZeFN3LTAtSUJGbERjSXhRaGhhM1k4LTFyZnlXcTctSWRqRFVlemF4OVNYU1NpUXVhS09XZWl5NGEtV0xnRjJQVExWYndRTjBVUFp4eURRb3FhQ3ZzR0RFQzlmYUJKNHg0Q2RQMGstanZQYzEtRTRwbk82SGRtVE80X2xyUkpWbGsyUUo1eGpFamk3d1RrQTNibGVVT04xWVc2SG9iVUhtQ3NZY241QjNXQzYtdG1KY2NDN2o3dknSAdIBQVVfeXFMTVJFdHJoNjlodVhESjlJb2l2QUNOaEVyRk5BcEtlYTc5Vy02WGpnVGNRalE4WVpVbUFSQndqYmd4OC1tazJieDBtMmQtTFU4U0dLZXR0MXZwZ1k0VmlDMTg2c09Gd05HQjN6Vi1TR0VPanNDbmtVS1dra3RIeFhWV3NkLUl3RVhLY281TTRpNkp1bTBGWFpndXFFMWw5VzdObFNIdXZ1eXV5andfeXUxUUtQc01nTkR1N3hXUnV6Wk4xcEdBYnhJUnQ4Zy01bXc5TmR3?oc=5",
+   "d": 1784790000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Godrej Capital Enters Gold Loan Business With ₹117.5 Crore Acquisition Of Kanakadurga Finance",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFHRmRHOHY3YUdvWk9PT3pFeW0wY29aY0dFVjNFSnZ2T3BLYzJPR3JRZjR4NEpYVjB0UkNuRG4tZ09vUmx0RHFLMmQxOFA1enBjbkdKT19JZUV4amhuMWpYR05JU3JsZThZVVFhbVExR3hzam41VXFzQllOVE5WRXhwd1l2V1hPRmlzaHhYbm94c01RenY2LV9tZDUwWEFkaEtfaEluT2UzU0UyMUJRRkNpMA?oc=5",
+   "d": 1784790000000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "Godrej Capital enters gold loan biz, acquires Kanakadurga Finance's gold portfolio for Rs 117 cr",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT0lNUk9TR0ZvMHpITk9iSHA1LWZua3pDNUFVeEN3NkhBZXQ0UzFMdktHbHJRaW9fREpIUGl3bWlCNl9qZl9lQlBSRnM1RTZVSV9aV044eEZDUEc5RnNzSF96YXZnNzJhakVaRVI4RmJhVW5QdF9CbUVmaHJ6dmVEaW1CdVhUaFhNWWQxLWZ0UDFOX3JxLWxGelBmaC15dnlSOVBwc2xtOWpzcWUxYUNWdlpVX0NjRHlEVkhfQVB1RmZFeWRnTDFSYVdGX0ZQUUFNaE52NnFhVVl3aXFRcnJTbWszckhTUdIB6wFBVV95cUxQWlpnYU85X1VkY2N3ZkV2YWlDSmNzWTVlcloyUFBsQzBtdXA3c0t1WU5Zc0VqMGNMNWlrZWtEcjBWUUtQazBTdklLWXl1ZXJNLVhKRFJhOW1VdGFBOWI3VXU2eXRPMlZ3NUZBU1pPTmd3SHRMUG5ZVWdudlowU1BvcldicVJtYVEwMk1HZzZsYkRSVlBJUUhYTElIVXBrQTF2Qjl6NlNxMWlnZloxbTl2WS1RRGR3eGliUi1fZjQxX3hjUXllUnpiRkJCQXZkODBZbzAxUXdMMERUX0VyOXRGb1paRmNlaUMtODlj?oc=5",
+   "d": 1784703600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Godrej Capital to acquire Kanakadurga’s gold loan business",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb0JmUl9WaW96QzJXRjhLREtUY2ZnVWRrNERZcWFwLWYwc0RsWDA3OHd0eDc1U1l6UDdjeWNaT3NJdG1iMWItcDVwaG85WXlTZld1cmhCakROTWxQSGRzMmR2OFRRNFRBeFgyODIzT2dDSlQ5NEhjN21FWFd3dU8zd1EwLXZ6NUxqWHfSAZIBQVVfeXFMUGNpcVdMY3VjdWkzeXZYMnYySG5lTWd0Y2FYb0dSaFVQcDZMOTV2WDlObjRjTld6T1BqZFpNc3djcWFBVEprS2pfZ1FzVUpvckdNN2RXZ1FlaGpMVklrVURKZ2NLVFl2eklDTGFRUkFZYzNGci1TYm8yMzF3aExHMEd1WXE1Vm1pN1R0d1NJbzBMdWc?oc=5",
+   "d": 1784703600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Godrej Capital acquires Kanakadurga Finance; enters gold loan market",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSGhxMHN5RWNud2tUQVBfVjZNcjZEb3d3Q0w2SGpmM3l4ZDBTUWg0RktMaXhyd21wcUI5OTQxX0NuS3d2ZnZzYzd4djZaakoyOW1pWTFtRVJ2TDcwMlpSTGl2eG9EcVhtRU9mWjJtVFk1dUhYNDZlekRmMWZyZjhrTXlINFN0dHl5RDgwSmFsMUNGcUlkbFVpVEhSaDlUaWVIWkhjQkJUNV85endUeUxpOFRGcVI0dWlqakY3amtjRlQ3UTJWenVvLV9EbnFadlhWa3lLRkpTblVnODZBVkJ5cjBsN2VtTUJO0gHuAUFVX3lxTE1SM2c0QjJmZ2NJRk1LcktpdGhqQ3djaFRKZ2FNWGVpemttMDYzcU5VSVh4dWd4NlJJR1pHeGx0TDVrREZUZjJydnM4SWVOYkxxQWEzUk1fekxNN3M5TldFNUpXdWFuMTVRUmxzSi02M0lZSG5tNW13WHpEY0FyOGtzMFVnWVEwdWxXZUQzOEVyMmJWZ0I1ZzYtMWRBOFVxZlIxWXlGU2xMNUhvQndEejlEUER1OUNLdkNVV2V3SDlwZ0hoY1MyNGJqZjlmcHRpTkV3cDQ2M2xZTUpOTExwZC0tYzJsLXh6VlpuZFRIVnc?oc=5",
+   "d": 1784703600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Purple Finance to acquire Saksham Gram Credit for rural expansion",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzQzRnlLMVBRVkkyMzJ0X2xwZzFXamRqemxnN3R5MGYzdWZKYTVMS3JacXN1Z0thZHlqRkRBNUFNNFcxTEFQZ2FHcE1vemVYTGRHYnlCWXhCRjBZZHkzQnNrVWY0SWxiamhtVVpqX1lGSGtKcnVYOUN3T0FKeUZHNThDcllGb3R6LXZzX0cwT0hEZDhxMWlIU194dzdUeUQzZGlLS0JnaDktUTZnQzBHQTNGaWEwWjlTSUc3VmRCbW5rR2pGaXNTVjlfbUtsU2d1TW9xd2Vn0gHbAUFVX3lxTE1tT2FQRmltNlhZQmNnTzdrTFdBTnBGa1VFMFlxcTByT3dCaGJlZm53ZTRrOERteVBOa2ZmcHpzZUVVOXBzWTdibk15TkMteUhXVk04SEZ1R1lFUmdsVHJlWnc5cFpvaXc2MmhZNjRrc0RfVzF4ZmIwQ3E0bUU0YzNxX1JrY2RWUzNlRV84U3FIWEtXcmRlWVFGeWZoNGJQV1NuZXFkRmtjcVFOTVg1cjYyUndUWFdDc1duWW0xZUQzQmJpWkxwNmt5cmNXQzFMUTc3Z0JtVUhvczg1VQ?oc=5",
+   "d": 1784703600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Godrej Capital enters Gold Loans through the acquisition of Kanakadurga Finance Limited’s Gold Loan business",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSG5qaVdVeS1iYXhxTTdub3RhYUVncFNMdFE4VHgycGpVTDdqaFl0MHJjOW8tYkFqX2dSdkp3NnNlWkdydmhYMWJONzBsOU1JaW55bUNIcXpLeGxRR1BFbnZCSjRydWl3MDJTd1FCZm55ZUFtN09mX1lLRFAxQ19WeWZpZ19YaldzVm9IdEhXTjRpdi1kMDJmVDhTNlhTZlZ5NHdoZ0JLSWV4NGpmdGFLNWttaEN5bkl1cFN0dTBlaVB0V0VqcGFwd0daaVZ6YXk1WmJqVXNMbzhpRjhvc0hCd01rSnhycDlXcm5SMg?oc=5",
+   "d": 1784703600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Tata Capital to acquire gold loan company Yogakshemam",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3hoLVBiVTZhckFzVUtobURSMWlrdktWaE02YmZCU1ZrOXJjbHk1ejhaeUFINkpaRGpDYWNRZWdwU1A4dXVRUGNtRUdmWVVsbC1sajBwVXdXdDFXWFg5dHhZcTRCMFVINEdDaFpmZGhENE1vdGVCdWk5WU9pOWV5N1ZpQmJyUkxLOGRaS0ZuMTI2d05SNnNHUThKWWs2TldfeGRhcTFlUk82MEZ6MVFN0gG0AUFVX3lxTE9FMzA2V2gxc2tLVjR3ZFplZkdBS2VqRFJhWVl1TmNFdjlSeEFLVHY5cV9SRkE2bkgwbDh5bko3dXZ0TzV0RFpvQ1Y1OTdSaFhjNUdmVUhhemxjTllkUnRwWGNVNHk0Sm9aaDRTVDZFcFlMdVk0eV94cnRha1ozUjQ1TGxJSjVqeGdCRjBQcU80WklGM1g3elBHWkswMkhlMjNsVTFYRm9GalZZSllTajNYUUZxdQ?oc=5",
+   "d": 1784012400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Tata Capital enters gold loan business with Yogloans acquisition",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVdzM0RnNGVQWnJUU0VtajdRRUxmbUZ1dkF5bU16Uk1VU200am5MNGtyMzQ4X2RnNGdScnA4OXBSZkZUSVpzSXpwdlh6VFRxSk9QQThmZ3hGWDRrWmtncWxwQTNaSjQ4U2VmYkRNX2Y3Z21QM081N1gzZ1pMbHBLaWdxOGloNUNkUkQ2ZVF0RUtPei1YQmRJSnpyOVd1QWUtcnQwQjJGZ29Ceno1VHRpMkJrNFBYb1ZhNVE3TFVMMTNJZFJ5QkRQSzN5VDl6Z9IB0wFBVV95cUxOMWlSdzhkampTYnhlaWIzT0lqYlpVNmY5Y0NsOHR3dG9oRzNHdDBEbGswNU1HVFhEV3lwM0xlOGVTcWp3YVlwTS1paWo1dEhfeTh1M2JKR1VIelBaSUZxRFhMTWhEaUw1UEtuMlpYYWlSYWtpc01ja1VkSjVrTHo0cVNwb3hKb1RPemVoaEhJYXQwcF90ZVZTR0ZGZFF5a3E5TmtsVkdqRU5aOE1Yd0JWUHQ5WFFQUS1vUUJwN2o0MTQtZTczM1lYYWp6NHRuNS16WktN?oc=5",
+   "d": 1783926000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Tata Capital enters gold loan business; to acquire 88.6% stake in Yogloans",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOE9GOWh4UEEyUWR5QkY1NFFfOHJ5dVh5VFZlWEZpNzE3TzRHc0xXTVI1bzYzbTgtclZxdWxhUGlra3FxZjhFMFduaGl0MGp3b3VycHV0NkhhNTFKZmtvM1NpZkU1OFJ2SFVaUUttWlZWcms2VkVndlBxZHJNTnBCM29zSEpKUnp5RzhvcFRxOU1COXVpQjFuVDU0SFVtWnZhUTR0Z04ycVRfV25MX1o2c2xUMUVZaVRnUnVyU2VFVQ?oc=5",
+   "d": 1783926000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Tata Capital enters gold loan business with ₹318 crore Yogloans acquisition",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWTRZMklsUmZWOUdqU1c3aUxXN2NVQXZ2YnJrRTcxbGlfYjRoQ0MwYVp0T3oyZk1JVnJiaW81Rk1SSnpyY2RFb3ZPWU1MSWdKOGNxenZFRUdyZW0tT3h2ZEVqSVBOcnk3MXVsUF95SVlWOUZMcXBVMDVXWS1fclU3YVBrT3A4R095ZTNaUEV3Zzh1NEk2TXlJNDNYbTBMMFhPZUdjR2wwS1dYMk9GSDhodzNVcEtLWkdyTjV2Snk3TjVGbmdVdnJDRjd5UmFLeXk5c2NCWmg2Y054SmvSAeABQVVfeXFMTmhDVjYwOU5XOV9VN1ZNc0Z6OXBtbHU0Y3RqQUpHT3F0VjJaUXRIY1Q4WEJkbHJFOWVYYUw0b0lSSDVKdWhsUUU4d2JXcjJaNDgtSThvT2trZHdTbHF6aEctOUd4dlg0MmtEbmVmTWRzZnNBYm9ZUzFGd3Zzak5DVHZMVC1fQkJiMlhoUl9GVkJBOFIxZ1FLdktEME5URnhwS3VNeHVZUjFJNlNzc3ExRDBfNTNPTExCNFM5bUdsLVVoQ2xta1BkakxsQ3NKd0QyZWdDblFVdVo3bk1XamV5Umc?oc=5",
+   "d": 1783926000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "BlackSoil’s NBFC arm forays into solar financing through Creditfair acquisition",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUU9aVGRTZjhjM0ljWHBhRFBCZFlId2x6MmNCVnNpSG8yTkNMd0ZTdTRKOG9vUEY3REZFZjBtSEE1YXBDOEtpeHdrVjFZUDB4dzE3SGlmV0xFUEh1R3NlNGl2d0NYbFh4WVhSbWVqSE1HU1ZzUnVLTnV5SWVFZFJyR3F0LUQ4U3JEMWU2aHEza0l5YWhFSDNKOXJiRWFiQTdsaTJOWjhjekl6dUhKOERKYXhjc2tTVFlTWFlOTzVmZThZTkVOZFdYadIBzgFBVV95cUxPY1hWeVJfaG82bmFFWEJzMmh4NklHaFhjV3dzbzVTdzdLVUV1NG91LWg5bE45ck1mZms2U2lCMzAwdU1EcGJDb3h1WmJzR3dyMDN6WTdBb1M3X3NaaTVuelphNENBTHpnblo2OHlxNjNoWjRQaktHZHhRbkFqdXp6Nmd6SjdDQjBtZjBzSXUzb3ljTW1QczBnTzZINFZiZ0pvdjZsX2ZjN2tqZ01haEwzblFpSnFFTzlVQkhiS1FadTIzc3ZHZFZRdjFWSHNCdw?oc=5",
+   "d": 1783580400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "PFC-REC merger approved to create ₹11 lakh crore power financing giant",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT3JIeE1UTDBlUHk5b1IxZmR4UGRURU9yRzJxNTN4SlBiX3dhOXh3V2MzQkR3d05WZ2w2WUNpVkdXOE9HcUY3YThMOERHYkMtZHdzLWJDdG44ZGp3RngyY2NPX1RLNHoyY2tSLXZBemZkX0tFRzZwYWFWRjNiVGdMUXVvWVlFYno5emJhaEJEUm4zVm9mZlRWQWdwZHBiQmZzdzVaNWVaZVUyRG1fXzZ1TEktenVWLTdaSTlLTDZNcXd2YTMxa0F0MkhtQldfWlltUTBCcXotYklpZ1prRXFDMi1WVHAxZ9IB7AFBVV95cUxQUXVGNV9SWlQ2blg0ZC1tVm5rU2xWNmFheXVRT29rZ3c3VUZQZklOanBlbHNTdzFHNGRrUlZYSkFVS3dKdUFBcS1SNG5yV1BQeFNkdzE0RC05RFpDZy1jN0xxQmVWeUk3bTV4UTh5dkhuaWVWTDJzbUEyakpDTlFWSDMzbnBRMi12QUszeExFQnZkMC00ajlUeUdycXhkNWJua0JscXhScE4yQ3RmMlFuNlpWaVpEeGFIX3dKZmFzV1VKS1prWW1YNWs5eHV4MU0yWDA0Y2NvSUNyRUYwVkczcnJ2UUJDRGYxbUdQdA?oc=5",
+   "d": 1782716400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Board Approves PFC-REC Merger To Form India's Largest Power NBFC",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGk3NDBFbXBXQ3FZY0Z3enRSRUN4ZFA1YkFhTjR0NGtZOGwtb21DLTZGdjdZZlprNm1RakhyZWZNUG5QSVNJaGNsMjdNTVJ3TzZmUm1zeUZ3X2cyR2k1VHRfckFjakFIYm9ZbE5VQlFqbE5nVGpPU3J2QlpoakN1bTNGVkhLMTlMdXVBa1JtX2twNVFqY1p5VEU2LVFpU3FpWmxKTWl0X0pyOHdrcHAxTnE3REUwd2p0NVZUdQ?oc=5",
+   "d": 1782716400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI approves management change for Gretex NBFC acquisition",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWllHNXdDekE2M25sMjdJS25qVUYzeTh0NTRzdkVkLWZVaHd6bmlyeFNZZkkzLTdPaVFLXzNvU2RsclhYRXVSYzZZaGhPQzdTRm52Uno2QktOTTltZFVwY1dONUNJWWotd2NyODJDbUMzYTgtZXNPcWN1bS1leWVwalBvbW5Edi1ZYTk0bExUeTg1NHl6TF9FQXBBdTZjak9Ja1lNTnlobXNfVTgzT3BTZk5Ib0doZw?oc=5",
+   "d": 1782543600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "NRB Allows Wholesale Microfinance Institutions to Continue Lending for Five Years after Merger",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDI4bUcyOVN3YWZkZzRSc01md0NwMUV0S3NxNndCVkJTVmFfVTZxemUzaUx4U2cxRTExLW1ac21zUER0TDd1ODkwSVdsRFJFdl9rVThwcHNrakNQaXlKOFhXTHpsOGQxcERhbFN6Um1WS25ybnd2R0UzckJhRXVSOVFITWJ3OUdsb0JaM0pGR0tyNDBjRG9Jd1Zoc3NVMTR1NnRkQzZIUzh1WWcyZnpIaWM1bVRqVU5DeVNGbzZrTFBqdw?oc=5",
+   "d": 1782370800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Fairstead Expands Florida Presence With Acquisition",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBpZmotVHVvWTBPU3hNbkJEMGRUakZHRWI2bHlzUWpyZTVlN05oelhSNEQ4YV9iRTdXWnd6NjI1OHh0VG5XTzRlQ0U1Rm9CSnlNVGZLcXA5eGQ2aTJ4MUxSNkZhemdVaGVfRUtETVFZRGJJQk91YkVhSGd2M1A5RENjbm9OSUlfV3ZxSzZ3eXhxSzhR?oc=5",
+   "d": 1779865200000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Linville Capital Completes Acquisition of Fitch Irick Corp.",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3JnVjRhekJOZlktSUJYQ09OZ1o1MzRZWmt3RDBqT2NlRVZQXzFKWTRHMlZVUy1leFNYTV8zWXVIUHQxN1VaVXJtMWtkYWtPSE4wbXItYUl1S2xfRVJ1U1RGTWxxX29VTU11X0ttOFpUcEJiSnA0MjZnaEhyN29qWkRyZlFsMnZrRmdfVlhudUVPMG9ha2c?oc=5",
+   "d": 1777359600000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "Three Microfinance Institutions Sign Merger Agreement to Strengthen Capital Base",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXNLbjI4V1gtT3Rka2pFaUxFSklzYXAyQVNsam1kV0IxblRDemRvYW1BbUVjdXpKRXE4WkQ5Mm5wVVZLMjhpSVJzV183QkMzSXR2M1BMbl9rOUVGTjF0YnVza0lKR1NwRC0xNlR3RUtKcl9lWi1DaUNOS3M3V1VYM2JxN2Rtelg4RkhzQ3ppaGNFeENVWWFkcExVMFhUbWRLUXBaTFZKTEZaWm1Ta2c?oc=5",
+   "d": 1776061031000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Equirus' Ajay Garg on growth strategy for the PE fund and NBFC, and acquisition plans",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3FROEN4YWlhX1ZQQnMtSTIzTlBhZHdlcnZGOFlSOTFEeGtja2EzOTFRUFNRUXlScnRhTmN0UHlOcFMxckNVOU1xcjFDeTZkc2NCdk1wakpHNnRDVGVWMEhfTUlFNWZxd1Q4ZkxDbHpOMk1LSmduakVNczJ0S0YtU1pfMEdqX1BGQ0N4MUdhQjNYOGJxYTFzb0p3UFFHbVFWR2hOSHlyOXJiSW5wd1ZGTGt0ZER5eWfSAb8BQVVfeXFMTUhrQjJkTVk2V0d3dWxnbXZ5SW9iT2swQ3FQUGc0dFRUV0JoT001b3V3bnMyU1lmS1VYTEhQWEw1eDUzVFZUZXlfMWc1TW80QzJ6VE5VU3ZOcGlOMWVPSXZTRU1uaVlDR3paWGtVLXJfLW51Nk1uTUxJNXFZRWpscmE2dnppcHY5MkJheGE0NDAwclRaeVpGLUx2WVpTTGp2SWE4TE51T3BWRGdKaGlQeHFOV29QdE1IWVgzQzlzaHM?oc=5",
+   "d": 1775804400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "CCI clears Indriya's 14.3% stake acquisition in Aditya Birla Housing Finance",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUdpZTdSdnZPbXRfRDlYWFFmM2phc19OZFFfdDh6SUU3TXAxeWtGUVNGYlpNQWJRbGdZdUtMN2ZSNzRvanpuZ25UT0EzSVBLWVhrWTAyWDRwY04zZmxRaTgzaXQxWHlUZEZVa1VOMGtCcUJ3dkhXSzVWdEZCTGlkQzd5U3FvbTZGMnZWWEdWZngwZUpRa2VKU0NVWVdNVlFlVGdDeDEtY0dOaGVyRUw1dUZLbFZSaGVoNGN6T2RXWDYwc3RodVl2YUl0YkZhejRKNXBWZDljMDBfVGNMMTc4MmxIQdIB6AFBVV95cUxQSUFJRGlxM0tZcTBpc083WTBGa0J1ZTlKUjBIWXBmVWswNzJTaHlodGRaWWE0blBhQjF2QnBXbXU2YnMyejljd3RfOENncWhQSmI5SFpEWWVCamRBOHBubmlGTmtxVk1yZ0tDTDZKcE1PZ2g0RjZPYVF4Y1RpTEZOYnhUUHFBQ21RNWliZGRJNXowdU9iOHBlQllGX3JZV2RkS0p5TjdZaDFaSzZWQVhKZWVTV1dnaG9LUjBIazlxblR3VDBJRnRfcHltNFR3ZWQtTlpfRXNSWGRkU2R6UHVzN0x6Q1R2ZjRU?oc=5",
+   "d": 1775631600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Moniepoint enters Kenyan market with Sumac Microfinance Bank acquisition",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVotMzNDQURybEdWLTFGNlBYcXB3cVBQMGE5c3g5aE1obHlCZUtKSHpJcEpHZzlGSWd4YXFDeHZQT0ppcVI3Z2RMX1UxQ04yZy1VV0VMMmlLcmt3Zy1lX29xU1ctb1FYeFNIb3dLMWpENHZSRFoyVXlDMUd3NmQ4TnpPX3ZhbzFoaWlGU2tGZUFLRlVMSi1uRFI0QmFKVV9tUzRVTWN5bElicnM?oc=5",
+   "d": 1775113200000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Africa’s Leading Fintech, Moniepoint Inc., Enters Kenyan Market With Acquisition of Sumac Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTkNmOXR4dE11a2hVMzFNeERMT1VERGkwbFE3ZGFyTUNMRDlVSmNtTUNxdElXWnJWcjI4a1JSZDZPMzQ3MnFHSzNobDA4bFUyUUVDblV0Uy13WXhvZ3Vxd1E5cnhIZVZoWXJBZDh1Tl8ydFNpVld3MjFtLTNmNk9CZWc5MmU2WmJxenpzbXlCa3RkelpTYXptLUc2RXd0dnNTMl93UXo2VmtnS1YzLXpuV2h1NzFDYnZQOHEycHVsejZhek8xdWc?oc=5",
+   "d": 1775026800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Moniepoint Inc. Enters Kenyan Market With Acquisition of Sumac Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU2RPMUZpTlBCNFdYNWJJbDkwbW1fV1dFbzBEYjZTX3c2Ukg4ZW5XSzlWZy1GYXZodmp4OHpPZGRVQjdIUTdHUGN4LUVsTUNUdTFlNzBaRXZCZXFNUDlydHBSVnJKOGt4MURoYkwyT2xXc0NIQ25ZYXAxRmI2Q3MtS2l4blFRRnJZTzdMaW1WREtwSGtpUkdzdzFtbkFEdmVvUEcwdE9lWTRsdFBDVDlXM3BNWjVLamF5QnBBV2Q3SzRUMjFPNWlpczVidkNzaGdKMGVn?oc=5",
+   "d": 1775026800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Piramal Finance AUM crosses Rs 1 lakh crore, eyes microfinance acquisition",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNak9nZnJWM0QzNkVzcGwtaGN0UGtDcXhXMk5RVXRNWGF2c1JoVWc3eFhmbWFlZmdpTURUVWJ6U0RpeTk0aW43MDEtNEF1d21MbDBONG1UTVphQWZRRmhwY3lJdmg3YmdkSGxnZGlfQVItdUZ6eWx6QmFPY0QtdmFQU3F5YnpEb2hLMHQzcWlWakhEaXV3eElfVTRjU1ZISzBiWW1kZzJ4elo5QzVLWFVncGQ1S0Jja2s3b001dVNrUEI5RjBJU3NPWHNqZUZOLTFSSDZ0dHhvV1VHMXFXVVHSAeQBQVVfeXFMT0M2ZVAySGtEZTRxa2JVX3RDdm1zSDI1WF9DMVJ0NTA3MGYtbGZ6dURHM0Z1ZTNMQ0pxQ29PLTlCYVdGaTFrSEJtSVU1YTZIMDFPTlJ5eS16SXJVZ3VKbVRyLTBXNWpHcmRUcjlHcWZXaWw0ZWJHR1dPWjE0Q1d1dVFqY3JtazNXZlhsZjhiN2xnaFdwamxfR2JXNjQ1MGI1OHRWUUdTNURKUnBNWnZ2RndBV0xYSkVLdGFjY0hLWmFfajQxVUw5VWNCVFJLVWdXc0VSQTIxMXFSLXBfQmxtMjAwSWxW?oc=5",
+   "d": 1774940400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Nigeria’s Moniepoint enters Kenya with 78% stake in Sumac microfinance",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWFlYVloM2VkSWhLSFdkclR6OXBJR1RfYk1kVFMzeG1fek84SHo4eDFMOHJxN2xMUkJGY2dXQ0YzSFE5S21qZWNrZG1MUVZMb1NTaTJUOXBZWHlqLWhxa1hMZ2laSGtxRk1wcWhNLU9MZXpvb2VNZWdyQ3R1TzNFOUFsN2o3U1BPNUYxY1RNSjRGbm9ReGU5QXEzeGJURnNWMnRxMw?oc=5",
+   "d": 1774508400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Weaver Services closes Centrum Housing Finance deal after raising ₹1,450 crore from Premji Invest, Lightspeed",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTDlZcDA1NFZqQXd6Q2tNMUpIWFJNUS10RW9Sc0E4X0ZlQ3dWTVhpZDhpOU1LX1pPeTFlNkZxMFhPMUZPbmRJUWxhM1g5cFhtbGU4RlVLazIzZ3VhamI0VGtuQmVqS2tmVWhWa2t2YlJIR1kwbmd2dndkdDdSWWNoY1JWWm5wZTgyWS1DU24ycUNFcGxHVnh6T1lFcE54NFptN2MxTGJ5eXcxdUNpT3N4YmxsbnFxdjRmNVVuYTBvZjhaeG1HU1I1SDZveFVWWHRleHVoMzVtYUMtOEdLa0xCdVRWT0ZfaGdXSUttNtIB-gFBVV95cUxPMC1YSEltcjE5bl9rMTRKOUpXTkg1M0Y1cTFoTEdHa1pETjh1aEkwSWhSTHBDYi1rd2FhZnlnc3NMWUN0bjJMLVlPWWJnZDVTREEySTBJLTB0ckJuNTZaYnhCS0lDUHo0X0lGTGVIaUU4blpDTW0zSWZMdEVCS25uMmdjSWtCMTZ0VVBiVUVVR0gtY0E2QUkyb3NleXRqY2ZuNlc2bnV0emxCalVJYjNNTFZGQVVndUdnaWp3YkxzWWZZQm1tRFN2MGl4NFZDVDhCQ2xqMlZGYld1OGtZalBtQ1FXdXgxWnZBeW5tYURJZUJ1ZEVDUWhuZUhn?oc=5",
+   "d": 1773817200000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mobilink Bank Moves to Acquire Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQREt3bnVIQVcydlNfRnVEVHgwZ2N2WjNZYXo3clNxUTdmWFFUc2FsdDh6SmtwS3Y2Q2RJMmlENUtHNk1sRjFvNndzVFQwTHdtczgxTUNXcHdqb3gtMWNUUENaa19lZ0h0MXFoSmd3ajAzMm03VE5iLU9qNTEtSHZQRDZ0YXR1SGps?oc=5",
+   "d": 1773212400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mobilink Microfinance Bank moves to acquire Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEJVYkRBbTNYdm1jcTNvZkpydVJOUHIxNkl3Y3NhbjRvSWU1cEtSMHlha1NvTjdNd05vZXBJc0JmY3FTVkZBbG1kdU8yQ292WGkxcW5UTEJIbzZaWlkxX1B0LUVoWS1RU3FxUjRxSGVFSU1PNnpackxVcUVSRnZZNmJwbDktT3FrWHI2X3JBRTdOS1hWUXFkWHhtWkY4TV96WURycF9CcnlCYnAwUTA3RWtEVQ?oc=5",
+   "d": 1773126000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mobilink Microfinance Bank Initiates Bid to Acquire Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE5hRlJxZ3l4VWIzVEV1ZVl4NjNSRW1ES3h4Vk5wdGJHWm16TDhXMkpMRGlYbU1ZTTJnTXFaanpwMWl3ZklNTlZ3dlpmd0JrZ3ZoTmhhak9QWnRVUG1RMHg3SHpyMjQxMnI1SlI1ajNObHFqczRmUjJCS0RQOThDV2dnVERTVkxsRGlOOVJQZEJlSFlTSEFJUDE1aktHbnRkUlBmZmlQRnFlbHBLaW0w0gG0AUFVX3lxTE9kMVZzUXR2MXRRR0lYdkhIaTFkSmdweVIxbG9kQkJ3cFZ4LWJObHZvOGtRUTI1Z0JDZWVBNE5jVTQ4TkxUQ2FuLVZvRGhaUlZRLTJUNk1SNEdJbnR0ZHRWRjcyRmRMaEVOTUR6alc4bVgyb0JhekFWR2J4bkZ1eVNybVFsSlh6Yk50Y1A4eEtXZC1zZjFKRWp5YmEyNUtDeFZRdk1IR2hvdExIWnd6UFJRM0hkag?oc=5",
+   "d": 1773126000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "UpTik outlines platform roadmap, NBFC acquisition and fund structures",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcHo1LVpvakFhS3RPZ2p0RnpqXy1RV3BWeWFHQ2ZmZGcyQXF2ckMteWhNSDBhcWJzYWRxaUxOWnc4VldLWjQ4UThWMmNZSjJEY1NoS3FTdkVmY3V0Z0xTVTNTY2s5YjRVcmRudndtVVRmc2xUUjh5TkhvSnFEX2NwSVhuRHNOQ3V2Wk9nVk4wOF9TZkFjZ01LRzBUNVZQaDMwdjVWN3pkNjZtbExkVXVZMUlUa29CeXBtZnViQmlUS1pnV1dUS1FZQnE5dEk3NkJVaXBneUJuRnJ5WmfSAeABQVVfeXFMUDBwbHRsVVZOSmhjWGVMVldYMUpFSWhRanotM05EN1EwX1dEeEVIQWw3ZDQwYmRFWlpIRko2bzRabFpldkdfNElheGhWMEM1LWdvdHdSa1BiVV9YeXpTbXlPRE9kT09OSUpXdjRJVDU0UUR2b0FldUo2bXN1Ql9KVUtEZjZfeDZETkxOUUxNUEo5NmNWOVI4ejI0WmV0R09PT2JXM2RVZE1vcXVqYVQ2ZGU4Q0JfT3pwTmYzMFhPdjB6QWhaQjltd2kxVkVrbnlyam1wS3V0MzcxdUpFeXprMG4?oc=5",
+   "d": 1770710400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "UpTik Signals Institutional Push With NBFC Acquisition & AIF Blueprint",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVdncVdLbGZ0X0NRUGVpaGhoZUFhdjBYekJBTWdpcE9CNDR2eHZmSzVuWTJKSi0tRDFHRlpSNHdZd2tPMUFmNnBhU2NBTTVsZlFhelpkQ2lUVG1GWkxyYUhCbnNTV0x0QVlFcl9aMkFjYlZxR1I4TnpwQkhnc2RoZjRTc2dYRV9yUmg2S2FZN1A3NU5obVlMejVpdVFYbmhYdUxBcnpWR2kybG1feUJuOU1HUmpkejQ?oc=5",
+   "d": 1770364800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Paystack Enters Nigeria’s Banking Sector Through Microfinance Bank Acquisition",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUVGSkRGQlNHVmFLQzZjaTRnNVZJWnRRQlY3emdXSzctdjZsZGh0MTctejNIMko5MDVIblZ3cHBNZ1pRMEVLNG9LcGd1THROTWRLU29YRG5xMDNDal9tMUE0U2c4THNYUTA3aWwzVWdMNDRUSHBXRnVkNi1uLXNrUWhtTjVnR2xNOTVrT1VyTTNaM3lvLXJ6SkdyRk81dlBLMUNzWTQwRTg2TWM?oc=5",
+   "d": 1768550400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Paystack Enters Nigerian Banking With Microfinance Acquisition",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlRWT2xBNUJiN1NVNUFIaEhpRExqMGJzY1BEWmE2YXFZeVB3SE9lUTRsSjFpS1oxR2R1VklqNnBLLUFCUVlqNW55cUN3TGJIaUpYU2NVTW52ZkMzbnVkQUdkdHBTT2g1UURIR1VhZ3FZUGcybUNHb0stVEFiN1lGbzJwRDVFUQ?oc=5",
+   "d": 1768377600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Paystack moves into lending as it acquires Ladder Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qUHZ0QjJydlhfU0J6ZnVKb1Y4UVk1RV9lYVM2OXhDZndicloydjJnOXpCellxOXpRb0dhUk1rd2tIZ0FvTVlZWlkzWFlLbFVjdjJUaGhFQWZVRnpqb0ZibUVKdTQwN3hjc3NfTQ?oc=5",
+   "d": 1768377600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Paystack Enters Banking Space With Ladder Microfinance Bank Acquisition",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEIxOENEemtvakxlaEl5QVN0cUE5MGdvWVZGSVFnZnJTa3FHSGY4N08xSWFCVExyYjhKNHFtRVJWZWdjZUNGWDBZSDN5cTZpajJZRnd1YXl1amlUQmtOOFFGYVFsdHhYVjBIajBmeThycEJNR2JIVkptTmZqekVMZFJ1cnNxM3JoQWNXX2lMendXeUZDXzFFOUh2ck00Y1VBbmJOSktEWQ?oc=5",
+   "d": 1768377600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "The Devyani- Sapphire Foods merger, Microfinance apps, Indian cardamom and more…",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFRV1lqb3AyaVZxY0s0YkJsRkUzS2ZjdmFWeWJnaklaaXpWeHR3akliaHZ6OWVod1ctQkg0Z0dIZ0tYaHZPR3g0QmtCYnljQzJmdU42aHJWSThTc2l5NzE2OV96RUpucER5NFl1cTdsVy00TWZCZmxhUlZjVDZ1ZWxuZGo0bHlTMmlXeVc0MTc4bEd0WXFISG56Vjc5c0hKcUdZRGRGNU8?oc=5",
+   "d": 1768032000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Bajaj Housing Finance shares plunge 9%, fall below ₹100 mark after promoter stake sale",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdkpUQTRXWjhBUHZMdE43eEVJQ3ByMG0wTWFfcHlsSTF6MDJnRmJOXzg2dWJCdFRHZkJhSFBsNjB2U0FwcTN5UURLLXlIcTlDY0JhZEd1ejYyMUMxa3hMRm80ZEhVMkVZYm1JYlZnZEw1WExWZTJqSkFVMmhsZnk0RV9vZlNmZjlRekdoVTFOak5JS3hsY0pQR2xHNXI4b0FXZUdEZDUxVmJhQl92RmUzUE1aT1U2RE9ON3p5ejlvTnpZU2MzZ2l5Y1NvOS0yX0dKbVJwcUpPNHJJRjVNUEEtR2xFZHfSAeoBQVVfeXFMTThLcllKZXd0TWdGLXQxUkxjb3N0N3dHV3k3M1NvRkFSLU1qczYwQUlIcVRBMVQwZVhWTHE1NnVvU0toSlZiejR3QVhxZ3VqbEhzM0ZCQW1yNzZtejk3TWVqUWhCMndSX0xwM2dYa1E3OE42cUNEYzZDc01leWZVMzBEUG1JeTlNRVg3OXZkWnhaQi1Nclh4eE12Z2xxYlVJOVVyaUQ2bGk2eUUwWTVmRWowSkJtRmlrMnNIN0lOcDhYaWxHclppMTVibVhnTHFfSmxFbHBISlpYenR3T1ZtVDlyMS1vcVZfY013?oc=5",
+   "d": 1764662400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Bajaj Housing Finance share price crashes 9% on stake sale by Bajaj Finance via block deal. Do you own?",
+   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeGloeHU5cl8ybmxDbk40OGNaQkRJdTlzd1p4YUdKcXliQlBsOGJvbXZPWXgyU2l4RWpUbVRjbEZTZVNIbVFDdEJMdE1IS0IwWjJlX3dBcmpiaGN4eTBsREZzM0J2MjdMUkMyUGltSHdBR2xvZDZKajBEMjBOOEt2eUx2eXI2Q1BSOFBUTnVZdzI1WlhDNThaY010Nlh1X0I5SkZnenNyTXZiWXJpOGdxTFFZUTMtT2o1dlg5b3cydEpzazlreHcteXJFXzNwZC1mVEdJenFPVGMyRnJoRHpOcnFCdkpOMEF0V2pjdWdjX3VXSEN1WjRkaGVQTzBVUlHSAYQCQVVfeXFMT3VuRC14cC13ZUJudy1neXNxT25HZmZVX0ZvS3ZYcDNxT3VxLWlJbFowVUxvY1NGcDkzeXUzWWRZZ21LUjVsMVdDVVdQVW0tZWdpVXRQN1F0VlNhVVJwcnp3SDA5RE1YeTBKYkw2ZUYzVWJWSW5NNjZsOGw0blFfdTROanNLS2FPRWFBTDRYbEY5NklmTVlXVlMtdnQ2bDJER2MzdG9xVi11VlFqM2JWTjAtT0I5YnlGYWtMOHNJLVZJRnlMTXNaenhIZ3RLVzdCQzRYTnJ1cXduYk9TTEpyS0ZzLWpLTTQ5d09Ja0FxNGdDT2NPU0xYTjhPd1k1S2pSUHJUb3U?oc=5",
+   "d": 1764662400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Directions, 2025",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlhiZGVRZERhSy1WWVVyTmNfOGltd29WX1N1aVdPTl9MT2JUdENkaFJTdngyUGk4Z0hoYW9pWHRnN0l6UUhsbW9Feld2Mzg0QjlNZ0IwOGxTd0d6M0ZMWEpkZ0s1bDdSMkJkVXZ2RkNiNC1nWTRQRHk0NW9BV05VSkdCM3FlMmZXTFE5NFlsTmtGWkVIZXlIVU1BamY1VnAtSDhON05LdFNWXzFJMGJQS1Zn?oc=5",
+   "d": 1764316800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI (Non-Banking Financial Companies – Voluntary Amalgamation) Directions, 2025",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmQwVHV0NmQxU3daaU5lMS16bDJDUkhQSEpqODlLeE9GU2FualpCWjFkcnNBc2N0aVljN2E3b0hMaVJnVTR4WF84eUh6d1YzOGpldW54VGg4ZUtyY3h1cFFxSFktWnJhTXNZVi1EWjhHdldBWlRGeGtGYVlUSzY0Nmttbk1BUTlJQ1JLaXNyMlNIbG9WVmE4d0FLX1RDcU0zZHUtaQ?oc=5",
+   "d": 1764316800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  }
+ ]
+}
