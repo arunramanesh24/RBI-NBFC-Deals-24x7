@@ -1,50 +1,58 @@
 {
- "updated": "2026-11-27T03:51:20.392Z",
+ "updated": "2026-11-27T13:15:34.100Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 31
+   "items": 29
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 31
+   "items": 28
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 83
+   "items": 28
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 31
+   "items": 85
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 31
+   "items": 85
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 31
+   "items": 28
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 93
+   "items": 199
   }
  ],
  "items": [
+  {
+   "t": "Mahindra Finance Denies Gold Loan Acquisition Report",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVVNqV3RUT25kZXpBNzhZWUV0bFdreG5saDdiZVFOaVpLWlJLcTVpOWFocnBPeTRsMERhV0R3ZkEwX3NGWGVsYzJFTW01Q0VMUVRTMm0tNVN0R3U2XzlWajFvVkRTUDF5dUhsTHE5RWJRMVY5dkNnVW9ORXd5TEF0TVhUMHNUc0xsUEVEWmxMQXRTcjlwNG9Xa3JNbHFCRGh6N2VLOU1QSnNMRmhSNmhzbjd2ZC1wYnVpV09wTjJKTmxLdkE?oc=5",
+   "d": 1795774839000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
   {
    "t": "Mahindra Finance Rules Out Gold Loan Acquisitions",
    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFRGcl9MY3AwWFdHVHpDYUxLelJqSERyLXk4YzRhTm1qX05IVW5RTFItTmk1NmwxMFN1UkU1MFlHdmpQN3loT195WHQ3VFpBdDEtLTFfanlhaHJMSVBtQmJ4SGJ0QmJRNE5VSUo0OTBPdDBaZl9mal9zQlBBcnN6dHBhMVdCTzM0QXlfSVZuYU55Y0VnVEtmTg?oc=5",
@@ -126,6 +134,14 @@
    "x": ""
   },
   {
+   "t": "Blackstone to acquire 16% stake in IIFL Finance as NBFC announces Rs 6,414 crore capital raise led by glob",
+   "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNjN4VGQxelFlWUtpYUdscUhqZG9tcm9vb01EdnlmQTJyU01ERWRyTXRUaEttSmV3dFdFQ2liWm1ySEFjWlBRTjBsalVfbUtEVDBHRGl2ZWtxUHhOQzFjSVh1T1l5c2RCVWJHWFgxZmphTWcyemEydUFzR01KZm94YTlwa21MYWlZQ3JYUHA0SEZmVEVmR0duXzZrTHJ1TjdYcmdKczJMb041Y2d3eF9XTERIRFhzQThZWW5SbTFpUFRVU0pzMzk1OEptM2I1MnF2RW9KdnkzSENQdlRVN29vYWhlUVVrUWg5OXR1QkhrUkJocU9fUjgzcjNUdWR5c3V4TTdEVHQ1NzJRMXgtSGRoTUlFSS11NU9CcVB1c05ia9IBpAJBVV95cUxNSFVTVUt5cE4zeW4wT0Y5SFZBR2NjV3g4ODg0YlBYY2YyOUZLNzZxeHVvUU5mTmlPZ2Naa0Y2R3hsMnljbmtFWkUtS215VnhQX0NFc0R6eFlxclpLV0Q3M01MTkNQR1RzRlctRlQweXBFSGtHd2M0VTg1SlhSaTZaUjg4ckoxQmlyNjh6T0ZWTHRzbWEtU1hxQVE0S3dKR1Q4WlZVMUtvSno0S0h0aHFhSk5mUzl0NkctTVdRekRpbjNWS3dEam1aVmdtTTJlZXNCdEhXdzVxWWFiU3ljRnRBTlg2TU5vWVZBV2Y2ZGVSeWtqMkxjS19BOThUb1V2SHItNUJVdmFBVUcta0lrVzFnRGN3YURKUUhiU3ltSzU2NzVmWENt?oc=5",
+   "d": 1794297600000,
+   "s": "Moneycontrol",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
    "t": "NBFC Merger Approved Despite Loan Portfolio and Valuation Concerns: NCLT Mumbai",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFJSRHlfSC02SWJPV3dTY2xPcVpOd2J1b2ZMSFQ5VjllSDBOVDJ6M3ZFeng5VTB5VDlnc2ZSSkZmWGRtMEdZWnh4bE5kYUtRb0E0M19LRFZGT0xudHd6QmFERDEwX1lYdGZ1aXd1YkMtWDFzYnRyaXBDcUpxMjViWW5QOTI0VHhLb21LVTdFYnM5dTVJSnJiNEtLOXlPM0V5R0ZTeg?oc=5",
    "d": 1793865600000,
@@ -187,6 +203,14 @@
    "d": 1790578800000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Tata Trusts Propose Merger to Keep Tata Sons Unlisted, Shed NBFC Tag",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONjdyVjRjQnc0cmF6eHhlVzFnY2ZQc2JHUy1tNDB6T0NIdzh2c19QVlVkWE1ZMENta21XNkhYSWxqc2dYQTIyQXNTb2JOdG5jVHJxakl6cDhmOWgtdk95Wnc3QW9IRmFkaklVcWdPODFBTHlMc2pCNW9IQm4xYldsTWFJM2FvWjhtOEdNVkV6czBPdmIyc1hWSm9hN3o2U1lVSE9zTkh3Wl9KTFllYjdFUGRBbk1adWxocDdHWmZfSjdvMmw5LWl5btIBywFBVV95cUxOLWFPeUkyMmxHTjBtUzBIYUJfUlM3Y25vMW42RVUwZVVVWFVQcWdVa2RuUU00bGhMekZXWnlYX3JianYwV2ZFVVRfZk1jLWlxLVNjcDN0aWt5TTdTemtNdnl6WjZsSTVyMjN4cnRGV25EejhXYzc2SzNoR0NvaXhIbF9zVDBiRkYybU5XVURBTVNsUC1YZjJKLXh5aHRHT3dWMGtfSGszNG1YWV9uSEhTeFMyaldCaGFuUkkxeU4wN2stWlcwcFpWa3Z2Zw?oc=5",
+   "d": 1790578800000,
+   "s": "Rediff.com",
+   "c": "Merger / integration",
    "x": ""
   },
   {
