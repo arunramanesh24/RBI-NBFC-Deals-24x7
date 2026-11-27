@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-26T21:53:36.141Z",
+ "updated": "2026-11-27T03:51:20.392Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 81
+   "items": 31
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 81
+   "items": 31
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 32
+   "items": 83
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 32
+   "items": 31
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 81
+   "items": 31
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 32
+   "items": 31
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 145
+   "items": 93
   }
  ],
  "items": [
@@ -547,6 +547,14 @@
    "d": 1768377600000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Paystack enters Nigeria’s banking sector with Ladder Microfinance Bank acquisition - innovation-village.com",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFUyZzd2YUVvM0JKb0NHYzFqQ0wwdkpxMjJRUWFtbzUtZ0pKUmtGUmtlUTgydDVTTmktelgtWE8wQTZTckZBd0ZBNGVUaEJEQ3FmRDBrSkJaamJOMFZULWhEcU14WGVhZFZwbEVubnpFU0JqMzhxb1pJMzVEUjAzbDVBX3E5dEl2MnREUFVBYlF2T2hOLTRYU0VlTGp0T21nMUZuMF9lS21BS0VsTlhlZlBTWQ?oc=5",
+   "d": 1768377600000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
