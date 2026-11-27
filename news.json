@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-27T13:15:34.100Z",
+ "updated": "2026-11-27T22:09:57.484Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 29
+   "items": 86
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 28
+   "items": 32
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 28
+   "items": 86
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 85
+   "items": 86
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 85
+   "items": 86
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 28
+   "items": 85
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 199
+   "items": 204
   }
  ],
  "items": [
@@ -51,6 +51,14 @@
    "d": 1795774839000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mahindra Finance denies plans to acquire gold loan cos",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0UwdEF1TzMxcmR1dkQyVzJnY2dOYlR4d2NrOEh5NDRwbm5lR2d5WU5xMklnTWVKQWpJYXhGclJvNWszR3Zmd3BSeWVWengzQVBuRldPM1hWM3hlZnpydlNuX05ZMjh4TnpPbUNJcGdvZmk5TmFhX2lEZ1BiZzlmVmxXZlY2MXdwNXY4eTk2N2Q1dnZUWENUVVln?oc=5",
+   "d": 1795523269000,
+   "s": "Bloomberg",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
@@ -161,6 +169,14 @@
    "t": "RBI Update - Requirement For Obtaining Prior Approval Of RBI In Cases Of Acquisition Or Transfer Of Control Of Non-Banking Financial Companies",
    "u": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQaGtJZUxlYmJud1otOE01T2tzWXRyWjlWdWhJZDdrWjhleTB1anlHRVhxa2RjR1ZpRjIwaW5zbHc2Q1VrUDRtV3FPVzdvak5Kb2JwVG9oLUVqaFkwaW5MM05tT3owa25PRnJBWElvZ01wMUdjcHliQnoxRGMySmNIeGNOLUpQckUzbndlZGdZT1poVkFZclBUZmZNR1h2R1JaaW9ZNUxreG9vdDZxVktBUWxOOEhMUlRmcWZwRGJaZjNCUUx4aVpKNVNBUXFtMlhnT3ROZVJLSFVla0RzR1djSFZMRzAtbnFNdXJWcjJadWVXNmc0blZ6b1NjXzlnZG0zZkstUUFVbjBmX0Z6U1IyTWlNZF9zSjZNbmF0Tm5BZHd0Ry1xWHFPblNqdE0?oc=5",
    "d": 1793348752000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "TATACAP: Earnings rose as funding capacity expands and a gold-loan acquisition awaits approval",
+   "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTUZlaE0wUFdwUXZjZzdUQTMwN2FkZTZYZ2xQM0RfMjZBNWRUZVh4a2FSSWY4cXBaSDJ3ZVM5LUh4WUc4VE1HOEdMZnRiblFzZDZOM18wRU9SS19XMEttOGxOaHhrOWRMeHo4bTJYYUo1a1ZsQjNraW53LVBCNk5hdnUzY0JrSHdmdnExMTQxQjQwdjJWalp6NFg0V1VVR1hYeTNvcjdESlBZaENHUkE1RHotNWU3dy15d29ma1U4VklmVXNQb0JRbnVVSExiRFFVZ0s0OE12cDdmbmhtVF9kbnpFeWx6ZFhwbUJjUmFlanFmNUNIWllMamxSNlFqNXJJamptaVRGYw?oc=5",
+   "d": 1793084400000,
    "s": "RBI",
    "c": "RBI / regulatory",
    "x": ""
