@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-28T04:01:57.304Z",
+ "updated": "2026-11-28T13:21:35.905Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 84
+   "items": 31
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 84
+   "items": 30
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 84
+   "items": 31
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 33
+   "items": 31
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 84
+   "items": 86
   },
   {
    "name": "Finshots",
-   "ok": 0,
-   "fail": 1,
-   "items": 0
+   "ok": 1,
+   "fail": 0,
+   "items": 31
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 252
+   "items": 203
   }
  ],
  "items": [
@@ -67,6 +67,14 @@
    "d": 1795518581000,
    "s": "Yahoo Finance",
    "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "IIFL Finance to acquire Samasta Microfinance",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yWlV5U05VYjV2RHFQemdKS0FNZEtDbG1sVXZMRjdaWlF4UFh2d19VV2VyNERWcUstblpLaUtPNjNqV3FYcW9CTFhnRS1PV2xmRWVBVV9SYlBWRS0tM3MwWFpiYlpxOTZIVVRQNHhzZmFBSEczRW1rR2RRZktiRU0?oc=5",
+   "d": 1795507200000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
    "x": ""
   },
   {
@@ -625,22 +633,6 @@
    "t": "Bajaj Housing Finance share price crashes 9% on stake sale by Bajaj Finance via block deal. Do you own?",
    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeGloeHU5cl8ybmxDbk40OGNaQkRJdTlzd1p4YUdKcXliQlBsOGJvbXZPWXgyU2l4RWpUbVRjbEZTZVNIbVFDdEJMdE1IS0IwWjJlX3dBcmpiaGN4eTBsREZzM0J2MjdMUkMyUGltSHdBR2xvZDZKajBEMjBOOEt2eUx2eXI2Q1BSOFBUTnVZdzI1WlhDNThaY010Nlh1X0I5SkZnenNyTXZiWXJpOGdxTFFZUTMtT2o1dlg5b3cydEpzazlreHcteXJFXzNwZC1mVEdJenFPVGMyRnJoRHpOcnFCdkpOMEF0V2pjdWdjX3VXSEN1WjRkaGVQTzBVUlHSAYQCQVVfeXFMT3VuRC14cC13ZUJudy1neXNxT25HZmZVX0ZvS3ZYcDNxT3VxLWlJbFowVUxvY1NGcDkzeXUzWWRZZ21LUjVsMVdDVVdQVW0tZWdpVXRQN1F0VlNhVVJwcnp3SDA5RE1YeTBKYkw2ZUYzVWJWSW5NNjZsOGw0blFfdTROanNLS2FPRWFBTDRYbEY5NklmTVlXVlMtdnQ2bDJER2MzdG9xVi11VlFqM2JWTjAtT0I5YnlGYWtMOHNJLVZJRnlMTXNaenhIZ3RLVzdCQzRYTnJ1cXduYk9TTEpyS0ZzLWpLTTQ5d09Ja0FxNGdDT2NPU0xYTjhPd1k1S2pSUHJUb3U?oc=5",
    "d": 1764662400000,
-   "s": "RBI",
-   "c": "RBI / regulatory",
-   "x": ""
-  },
-  {
-   "t": "RBI (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Directions, 2025",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlhiZGVRZERhSy1WWVVyTmNfOGltd29WX1N1aVdPTl9MT2JUdENkaFJTdngyUGk4Z0hoYW9pWHRnN0l6UUhsbW9Feld2Mzg0QjlNZ0IwOGxTd0d6M0ZMWEpkZ0s1bDdSMkJkVXZ2RkNiNC1nWTRQRHk0NW9BV05VSkdCM3FlMmZXTFE5NFlsTmtGWkVIZXlIVU1BamY1VnAtSDhON05LdFNWXzFJMGJQS1Zn?oc=5",
-   "d": 1764316800000,
-   "s": "RBI",
-   "c": "RBI / regulatory",
-   "x": ""
-  },
-  {
-   "t": "RBI (Non-Banking Financial Companies – Voluntary Amalgamation) Directions, 2025",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmQwVHV0NmQxU3daaU5lMS16bDJDUkhQSEpqODlLeE9GU2FualpCWjFkcnNBc2N0aVljN2E3b0hMaVJnVTR4WF84eUh6d1YzOGpldW54VGg4ZUtyY3h1cFFxSFktWnJhTXNZVi1EWjhHdldBWlRGeGtGYVlUSzY0Nmttbk1BUTlJQ1JLaXNyMlNIbG9WVmE4d0FLX1RDcU0zZHUtaQ?oc=5",
-   "d": 1764316800000,
    "s": "RBI",
    "c": "RBI / regulatory",
    "x": ""
