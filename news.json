@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-27T22:09:57.484Z",
+ "updated": "2026-11-28T04:01:57.304Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 86
+   "items": 84
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 32
+   "items": 84
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 86
+   "items": 84
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 86
+   "items": 33
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 86
+   "items": 84
   },
   {
    "name": "Finshots",
-   "ok": 1,
-   "fail": 0,
-   "items": 85
+   "ok": 0,
+   "fail": 1,
+   "items": 0
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 204
+   "items": 252
   }
  ],
  "items": [
@@ -107,6 +107,14 @@
    "d": 1795497717000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Mahindra Finance denies plans to acquire gold loan companies",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcE5PQm8wNGxhcjBpWEJ5ajA1VGpvV0ZHZnNaVmZIMGFRMGdRRGZkRlBPNnlzU25GUzdUUnIxaTRmZWJMdk9wWEtGN3hDQmo5elhkaG0ta3VpOEJaa21zeEo3NkF4WmM1LVlJbnpodkJxY0tkdFVCZnNFTHB2SXpwSGF3ajlQNHhzUllwbmJoQW5PQ1RpWm5EdGdpdEhVQmNqM19vRHlBcVRQVExCemxMMjkxbEl3dVdoRHM5MTVIRHhWaWV4Z3I3b25vTFRYNFFxaFE0WNIB2gFBVV95cUxOU1JtblZmSDdsZ0thNnoxeFZfNERfVVZlNEdIY1kwRUl5dGxMTWtueUdBQ1h6OThSZndVMTUxQ0JDOW9nZWVYSEp3QVhCRklSNHZEMDgwRFpQOHl3bmxhdTZpcjVpZ1V2UllISEhBS2o1V3h3aFRxMmpleDVwT2lFUlBudDZTM2NlOGVSNi1EM0V6RWNxWlF0eW1BbHFIS3JTRTRZYnBwUkFDbFFac0J4Q3I1ZldLa2o3Umt5QVZ5a0pfUDg2ZC1rQm5tOS15TWFCMHRaS2lBMzVEdw?oc=5",
+   "d": 1795493799000,
+   "s": "Moneycontrol",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
