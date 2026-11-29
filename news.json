@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:43:02.301Z",
+ "updated": "2026-11-29T18:56:21.420Z",
  "sources": [
   {
    "name": "RBI",
@@ -11,37 +11,37 @@
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 85
+   "items": 87
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 85
+   "items": 33
   },
   {
    "name": "Moneycontrol",
-   "ok": 2,
-   "fail": 0,
+   "ok": 1,
+   "fail": 1,
    "items": 33
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 85
+   "items": 33
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 33
+   "items": 87
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 99
+   "items": 153
   }
  ],
  "items": [
@@ -155,6 +155,14 @@
    "d": 1794556800000,
    "s": "Yahoo Finance",
    "c": "Stake deal",
+   "x": ""
+  },
+  {
+   "t": "Mobilink Bank Signs Agreement to Acquire 82.51% Stake in Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczRxT19iWHRtLTdoOFZnaFBaRnp4WDU2TlhybzMxaFg3SVFyRE56dDZaZFhtWDQ3ZzcxRFlxZUFFa2lOZUllbzV2RE5JWU1XNTVVemFfYnUxbzZGVHpORElPT1NYendwODc5dzE4SVpGM3RndWRVbzJLeEJOenVHTHZXOE5hTW15ZzBxUHU1QkMzYlk5X091dFdjbkFRcEtveGpsY2xtUHJuTVhJNTBfLVI3RHTSAboBQVVfeXFMUFZOWUJGWXBDYWNrVUxsMURwUmkwcUdybldoTk5RZ1JZdlVmMTF3NjV1WjV3VnhxSG5CS2tUYUM3elhGZ3pVTWxBckNFVV9MSTZIQTNQVFdLbloxLW9xY0g2Mmo2UGN0T3FYU3RiZE40R1Q4bHZYUV8yS282dFhEa0RoNTdlR25Va05vZUp6S2FSR0hScVVFcVh2MVdFLW9hTmQ1M1pZaFpTT1JZVGVjYlVPRm41enNnRWNR?oc=5",
+   "d": 1794556800000,
+   "s": "Bloomberg",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
@@ -563,6 +571,14 @@
    "d": 1773126000000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Pine Labs Completes ₹13.9 Cr Acquisition of NBFC-AA Agya Technologies",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzBPVW14SlhjS3JCMmNtc0lXU0QwSmJVOTUwT1JLUTV1NlRQWWZPclNiYWxkYlNlNzQ3QmIyS2ZybWZ2c09Ud3FoRGszUDVCQ1BQT2tBQzFtLUladnhveEVXcXd4Z0xfa1ZIdFlqV2JXNHo4NVVPTUcwc212MFVRcE1ha3k3eGJnTGpFYktVWEdoeFJXM0xmT25FWXZPS3paZGN4M05EdmtKRXJo?oc=5",
+   "d": 1771574400000,
+   "s": "Bloomberg",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
