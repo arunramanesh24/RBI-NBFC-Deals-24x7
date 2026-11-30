@@ -1,50 +1,58 @@
 {
- "updated": "2026-11-30T09:25:20.288Z",
+ "updated": "2026-11-30T22:44:50.614Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 86
+   "items": 33
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 86
+   "items": 31
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 32
+   "items": 31
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 32
+   "items": 31
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 32
+   "items": 31
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 32
+   "items": 31
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 149
+   "items": 201
   }
  ],
  "items": [
+  {
+   "t": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
+   "d": 1796064000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "The Reserve Bank of India, vide its Order dated October 16, 2026 , had sanctioned the Scheme of Amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) (Transferor Bank) with RBL Bank Limited (Transferee Bank), with December 01, 2026, as the Effective "
+  },
   {
    "t": "Capri Global Capital invests ₹200 crore in subsidiary Capri Global Housing Finance",
    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWEtoaWhsODlBa19fMUIxMHI2dS1JZ0hnTTVJUVdXZFl6bW1YcW1kWEFlVmZFQjd4QU5KUDFNM2laYS1zZDJsN2pYY3BqSkhBQWJ5d25ubUNSU2d3Y3NrTnUyMVVDdUxERXppdGVHVmZnUVo4QmZGNlBLWVlsS2oyV2todld4TWluZXh5blg2THo2NzN3V3RSY0ExUnJtdzYxWjh3Xy05RHkyLXM2ZEVxSkFIWEFzNUN2SUFTTg?oc=5",
