@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T11:18:40.371Z",
+ "updated": "2026-12-02T09:11:45.915Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 33
+   "items": 79
   },
   {
    "name": "Bloomberg",
@@ -17,31 +17,31 @@
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 82
+   "items": 32
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 82
+   "items": 32
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 82
+   "items": 32
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 32
+   "items": 79
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 246
+   "items": 143
   }
  ],
  "items": [
@@ -649,22 +649,6 @@
    "t": "The Devyani- Sapphire Foods merger, Microfinance apps, Indian cardamom and more…",
    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGFRV1lqb3AyaVZxY0s0YkJsRkUzS2ZjdmFWeWJnaklaaXpWeHR3akliaHZ6OWVod1ctQkg0Z0dIZ0tYaHZPR3g0QmtCYnljQzJmdU42aHJWSThTc2l5NzE2OV96RUpucER5NFl1cTdsVy00TWZCZmxhUlZjVDZ1ZWxuZGo0bHlTMmlXeVc0MTc4bEd0WXFISG56Vjc5c0hKcUdZRGRGNU8?oc=5",
    "d": 1768032000000,
-   "s": "RBI",
-   "c": "RBI / regulatory",
-   "x": ""
-  },
-  {
-   "t": "Bajaj Housing Finance shares plunge 9%, fall below ₹100 mark after promoter stake sale",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdkpUQTRXWjhBUHZMdE43eEVJQ3ByMG0wTWFfcHlsSTF6MDJnRmJOXzg2dWJCdFRHZkJhSFBsNjB2U0FwcTN5UURLLXlIcTlDY0JhZEd1ejYyMUMxa3hMRm80ZEhVMkVZYm1JYlZnZEw1WExWZTJqSkFVMmhsZnk0RV9vZlNmZjlRekdoVTFOak5JS3hsY0pQR2xHNXI4b0FXZUdEZDUxVmJhQl92RmUzUE1aT1U2RE9ON3p5ejlvTnpZU2MzZ2l5Y1NvOS0yX0dKbVJwcUpPNHJJRjVNUEEtR2xFZHfSAeoBQVVfeXFMTThLcllKZXd0TWdGLXQxUkxjb3N0N3dHV3k3M1NvRkFSLU1qczYwQUlIcVRBMVQwZVhWTHE1NnVvU0toSlZiejR3QVhxZ3VqbEhzM0ZCQW1yNzZtejk3TWVqUWhCMndSX0xwM2dYa1E3OE42cUNEYzZDc01leWZVMzBEUG1JeTlNRVg3OXZkWnhaQi1Nclh4eE12Z2xxYlVJOVVyaUQ2bGk2eUUwWTVmRWowSkJtRmlrMnNIN0lOcDhYaWxHclppMTVibVhnTHFfSmxFbHBISlpYenR3T1ZtVDlyMS1vcVZfY013?oc=5",
-   "d": 1764662400000,
-   "s": "RBI",
-   "c": "RBI / regulatory",
-   "x": ""
-  },
-  {
-   "t": "Bajaj Housing Finance share price crashes 9% on stake sale by Bajaj Finance via block deal. Do you own?",
-   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeGloeHU5cl8ybmxDbk40OGNaQkRJdTlzd1p4YUdKcXliQlBsOGJvbXZPWXgyU2l4RWpUbVRjbEZTZVNIbVFDdEJMdE1IS0IwWjJlX3dBcmpiaGN4eTBsREZzM0J2MjdMUkMyUGltSHdBR2xvZDZKajBEMjBOOEt2eUx2eXI2Q1BSOFBUTnVZdzI1WlhDNThaY010Nlh1X0I5SkZnenNyTXZiWXJpOGdxTFFZUTMtT2o1dlg5b3cydEpzazlreHcteXJFXzNwZC1mVEdJenFPVGMyRnJoRHpOcnFCdkpOMEF0V2pjdWdjX3VXSEN1WjRkaGVQTzBVUlHSAYQCQVVfeXFMT3VuRC14cC13ZUJudy1neXNxT25HZmZVX0ZvS3ZYcDNxT3VxLWlJbFowVUxvY1NGcDkzeXUzWWRZZ21LUjVsMVdDVVdQVW0tZWdpVXRQN1F0VlNhVVJwcnp3SDA5RE1YeTBKYkw2ZUYzVWJWSW5NNjZsOGw0blFfdTROanNLS2FPRWFBTDRYbEY5NklmTVlXVlMtdnQ2bDJER2MzdG9xVi11VlFqM2JWTjAtT0I5YnlGYWtMOHNJLVZJRnlMTXNaenhIZ3RLVzdCQzRYTnJ1cXduYk9TTEpyS0ZzLWpLTTQ5d09Ja0FxNGdDT2NPU0xYTjhPd1k1S2pSUHJUb3U?oc=5",
-   "d": 1764662400000,
    "s": "RBI",
    "c": "RBI / regulatory",
    "x": ""
