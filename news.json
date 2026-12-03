@@ -1,50 +1,58 @@
 {
- "updated": "2026-12-02T09:11:45.915Z",
+ "updated": "2026-12-03T11:49:40.159Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 80
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 32
+   "items": 30
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 32
+   "items": 30
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 32
+   "items": 30
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 32
+   "items": 30
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 79
+   "items": 30
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 143
+   "items": 188
   }
  ],
  "items": [
+  {
+   "t": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+   "d": 1796238000000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies &ndash; Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank"
+  },
   {
    "t": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
    "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
@@ -267,6 +275,14 @@
    "d": 1790578800000,
    "s": "Rediff.com",
    "c": "Merger / integration",
+   "x": ""
+  },
+  {
+   "t": "Tata Trusts have a new plan to shed NBFC, CIC status and avoid IPO. It involves a merger",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV3JKUmdEYTRVQ19MTGxFNVpVXzdjODR3Z0xMMF9kcVg5MDdmUW9ZSzBrVmNFbmtCaURwVGh3UDRYcFdOSVhEd1dfV1RxSEw3UDExMFhaNVpja2hNcFVpYWN3MGdVYndtWlh0X1ZqbURwWElDTmZyZGhRT1BEWXBFYVZDVnZwZ3JaNVdoSHJTSXpKUdIBlwFBVV95cUxPTFhKTVE1NVhDeG1nNkJKQnlNWFFOem9xb0tSYXU2YkljTnByUmsycnRieVh6Y0o3b3hDbVI1Y1JYa0M2RVc1OTF0TU5nMkZ1S0V2My1KUkJwb051YThJQlhIM19MSDViVzlRb3JxczEtd3o3blpRQW1rbEtqbWlQMnk5eFBsZXViSGtLY1Nvb04wOExxeDIw?oc=5",
+   "d": 1790578800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
    "x": ""
   },
   {
