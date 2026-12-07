@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T01:21:02.264Z",
+ "updated": "2026-12-07T10:00:18.021Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Bloomberg",
@@ -15,33 +15,33 @@
   },
   {
    "name": "Yahoo Finance",
-   "ok": 1,
-   "fail": 1,
-   "items": 77
+   "ok": 0,
+   "fail": 2,
+   "items": 0
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 231
+   "items": 229
   }
  ],
  "items": [
@@ -481,6 +481,14 @@
    "t": "NRB Allows Wholesale Microfinance Institutions to Continue Lending for Five Years after Merger",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDI4bUcyOVN3YWZkZzRSc01md0NwMUV0S3NxNndCVkJTVmFfVTZxemUzaUx4U2cxRTExLW1ac21zUER0TDd1ODkwSVdsRFJFdl9rVThwcHNrakNQaXlKOFhXTHpsOGQxcERhbFN6Um1WS25ybnd2R0UzckJhRXVSOVFITWJ3OUdsb0JaM0pGR0tyNDBjRG9Jd1Zoc3NVMTR1NnRkQzZIUzh1WWcyZnpIaWM1bVRqVU5DeVNGbzZrTFBqdw?oc=5",
    "d": 1782370800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "SMEP Microfinance acquisition gets CAK approval",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0dJOFZkNm80Q1JnVmhfWHpyMlNDV0h2c0RaUC1ja2dFLXNwcjlhT3FRbUttRFl5WUtGU3JBQlJoaDJVaktDcmo1RFU1dWNZb01BZk5qdjRWSTBZNmwyZlk2Zlp3WWJJaDNjVUNsVVVYRURjb0dsSHdBVHdGeDNEWnJra2lJNDhhdXIwdlpTRTdmOUFzWTA4?oc=5",
+   "d": 1780642800000,
    "s": "RBI",
    "c": "RBI / regulatory",
    "x": ""
