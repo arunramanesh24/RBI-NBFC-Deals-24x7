@@ -1,50 +1,58 @@
 {
- "updated": "2026-12-09T05:18:25.236Z",
+ "updated": "2026-12-09T19:10:58.535Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 73
+   "items": 76
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 73
+   "items": 76
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 75
+   "items": 76
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 73
+   "items": 76
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 73
+   "items": 76
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 75
+   "items": 76
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 221
+   "items": 228
   }
  ],
  "items": [
+  {
+   "t": "AHL: Mobilink Microfinance Bank announces intention to acquire",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fT3pYeHVERWlhQTlKV0dmUnlXWEFYWlF4OVZtSUlMOUhlQl9ya1ozMmZnd1N5ZGR5WVh1NmRqN0c1X1J3UXQtVkNsWnNXUnVUOWlDcU5MRmdWR2FGeGY3bzhZMy15bVlB?oc=5",
+   "d": 1796796480000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
   {
    "t": "Mobilink Bank Delays Apna Microfinance Bank Acquisition",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON0pQeGZhTTF3Qmhxeml0V3BCdnUxTi1JX2VKN2FkdEViRGxicmpKaVF0ejNqcnc5T0VaRm9aUGx6OGFGWnpvakNPX1V6dWEwSTRSYWRVLUREUHNaa1RMSmtsVWRKZ3Q3MTdMNnd5dzRHbWd5dVlPclNVRE9YdExVTkdoSC1XaTA1Q3F5bUFTYjE2azNCV0HSAZsBQVVfeXFMTWNvdEQtVzk0VlFKaThpODBVNV9OQnBveXQyV0ZkX2dTRGdlV0RhQ1FnRWlleml0UFJKa2o2S0FWbzY0NVd0MUNUMXlJcEExSXpCWTVrOFBoRm9aRndBQ1ROYk14eUtkMXBnSEpNRVQ2am1FTmNNT2dpMnFsdGU3WW92VVY1NXdZV0Q3UmVGLWVmMTNNaVB6WktDek0?oc=5",
