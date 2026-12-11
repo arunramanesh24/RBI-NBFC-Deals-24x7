@@ -1,50 +1,74 @@
 {
- "updated": "2026-12-10T08:25:51.427Z",
+ "updated": "2026-12-11T01:44:53.669Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 75
+   "items": 77
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 74
+   "items": 76
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 74
+   "items": 77
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 74
+   "items": 76
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 74
+   "items": 78
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 75
+   "items": 76
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 223
+   "items": 228
   }
  ],
  "items": [
+  {
+   "t": "RBI tightens oversight for NBFC merger, acquisitions",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1ladXh3dFJKN1dxVld3Y1VKRlVzMWZhUlhwTVg1Z3luZXc0ZVM0SEFHY3l5RGdRMHBFZWpYRDY2cklyUUtqa0k2VmZDZ2FqSG5penRjVGhGa3JBX1lQcFI4N2ktaFBvZU81bmhOYnVyY0dETXV4T1h3a0ZmeTNGUU11UjF2RkF0ODVJcG5ocFc5ckRXN2Q0ZDB0aHBnUzY1TTN0NGl2ZUJ1VlpSZS1IYnJ4ZjBnOUlGWWVkYkZHdGt0cTlFQzFSYU11N19FeUVTcm5r0gHYAUFVX3lxTE9KN0VKbXhqOVRiTS1mQXV5X0dBb0Rhb25RdnVpbG5IakladjhMTVZsbHZESlpUSTQ5ZExwNFc0alVGSVQ4Y0UtU1d4Um52dHpoaXR3cURWVGtKczJCQ1RQYXkxdmxTRGJIVDZxN0NmZFZWMTVSWXdTbHZUa2lEdGhnUzNXbzIxYmMtX3hScUhjNjFPdzZjejNicnpVODhJMEx0dldYRG82QUtxUjh4X3ZTTWhpLWVNMGFvM1dHSUNydEFlMkJ2aWY1THhHNVJZTGVlWFFWX3h4Mw?oc=5",
+   "d": 1796952960000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+   "d": 1796922900000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "NBFC Sector has grown rapidly in recent years and many NBFCs have assumed systemic significance. With the growth, there has been an increasing interest in acquiring stake in NBFCs by investors. Hence, with a view to enhance regulatory clarity and streamline th"
+  },
+  {
+   "t": "RBI Seeks Public Feedback on New Rules for NBFC Acquisition Stakes",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNODNrNTM4dmphMU1WT3JDY0NfRTNJaTJxd3Z0bXo1bzUzVm40aFZrSV90RWpRaC1mWlFpQkJTbExDQW04cG1oZnFDeDQ0RzAxcnZQOHdHV0NwdjhPNUZxczh4aVRnaUFGMThSWWZVQ2JDQ2xZOG1JUEp0bVFIWVNLN1lldFlsRkJCZmQteld1T2ZSQ3BfM2RhdHBfNzlaalZHb0JKS0gzQlhzWjNxWDhLdnBUN1hrNDZ1YkF3ck8tM2hyX3BtWmFj?oc=5",
+   "d": 1796909410000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
   {
    "t": "AHL: Mobilink Microfinance Bank announces intention to acquire",
    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fT3pYeHVERWlhQTlKV0dmUnlXWEFYWlF4OVZtSUlMOUhlQl9ya1ozMmZnd1N5ZGR5WVh1NmRqN0c1X1J3UXQtVkNsWnNXUnVUOWlDcU5MRmdWR2FGeGY3bzhZMy15bVlB?oc=5",
