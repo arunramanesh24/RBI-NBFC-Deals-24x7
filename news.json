@@ -1,50 +1,98 @@
 {
- "updated": "2026-12-11T01:44:53.669Z",
+ "updated": "2026-12-11T17:15:56.285Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 3
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 76
+   "items": 0
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 77
+   "items": 79
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 76
+   "items": 79
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 78
+   "items": 79
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 76
+   "items": 79
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 228
+   "items": 241
   }
  ],
  "items": [
+  {
+   "t": "RBI cancels Certificate of Registration of 36 NBFCs",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+   "d": 1797010800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "The Reserve Bank of India, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has cancelled the Certificate of Registration of the following companies. Sr. No. Name of the Company Registered Office Address CoR"
+  },
+  {
+   "t": "27 NBFCs surrender their Certificate of Registration to the RBI",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+   "d": 1797010800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "The following 27 Non-Banking Financial Companies (NBFC) have surrendered the Certificate of Registration (CoR) granted to them by the Reserve Bank of India (RBI). The RBI, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of Ind"
+  },
+  {
+   "t": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+   "d": 1797010500000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of &#8377;4.50 Lakh (Rupees Four Lakh Fifty Thousand only) on SRG Housing Finance Limited (the company) for non-compliance with directions issued by RBI on &ls"
+  },
+  {
+   "t": "Apna Bank approves 82.51% stake sale to Mobilink Bank",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXhnTnlQVFozVXVSU0YyUlBaWGJDSm1RREdNSFg5b2h2enBPWDljRk0wcy1sOF9jRFFPeE5janUxeUY5c0hCbjJWQ2JyTS0wWHhJcVNoMmd0cWc0dHRGcjVnZ29jY3RYSURyZmFYRHo3alAwQ09YZ09XZ3hOUGpEZ2J2ZFZHMDRoUFdid2dCNndWNWJPMHBORDlLWFh2UHJrRnBWMU9JdzlEb3Mybnc2dGRheGNzbVJWM0hBVDBQREFiQUxKcXQ1ZXlfbEF2bzh1YjlRck5qQQ?oc=5",
+   "d": 1797002550000,
+   "s": "Yahoo Finance",
+   "c": "Stake deal",
+   "x": ""
+  },
+  {
+   "t": "Mobilink Bank’s Acquisition of Apna Microfinance Bank Faces Delay",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRjBmQ0h4d0pEVHh5S1A1UWFOVVZkVFU1M0hmVUc1VWhfQTU5cGtibTViLXQyX3hHcE5ESFJxNlF0ZkpZUlI2b3U4UU1IUG5RQmZKWF9yMUg3X1BpeWZsUjB3M0IxTWw4U1BQT2k3d0NzN0lpOV84Z0pTOHV5ZTlRa2F4LThqUnllVW9tMmRHeWJTbzBF?oc=5",
+   "d": 1796988061000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "Mobilink Bank Set to Take Over Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0hRVG8xUFh2NmpPVE9mdnBLVGxSM29VQU9nVThuQTM2VTdMMXVPekdZVlpaWEZCZ1FQWHR1RFpLMmdORzJHay0wZVNFTXhoUTZ6SnkwbzdWcXo4cTY5S2ZMaC0yMG1sMXpsbzBHUG5PZk53OTdfS25fS2xzRHA5b3RjekdZSWZpZEtHZExNQ1JOanPSAecCQVVfeXFMTnFjT2IzUmpvNTZSMUtpdTBpblZfa3RydVNELVF4aGh5eVVyRy1kSDNKNWpHM0kyTFZ4MFR4TTR0LTVoeXpNdmlSVkcwbG14d05Fc2ViOWxwQzB4TTNLdmUxdmFoOUxUcFJNdTRmbWNza19MQ3AwQWltQWhGWVc5V2ZnMHU2SE5HUFVwbUU2eTNvWm5vVlNtZU1iR255UVk3R2xfejBVWE9ERlVLYWYtZjExTUdwcjgwX01idWh3V1VRekMzV1QyU3hfUGh4SHNGQnB1N3ZsTVRsR1BIcjd0ZHFaaENPWDUzRFhkRWNMQ1FvYVFzalI0U1pLQ3NIOVJDZFZMbVNTT3pMR0xSVjY5b2EzUDJ6RE5QS0N5MUtpMnQxQ0hwUDg1dTJTS2JRNkYyWXZNS09fdVJFTl9jaS1kcllKeWs0XzZmZ29haHRyN0h2N1dvWXJBZS1HblJxMnFGVEQtNnFkZDg?oc=5",
+   "d": 1796980691000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
   {
    "t": "RBI tightens oversight for NBFC merger, acquisitions",
    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1ladXh3dFJKN1dxVld3Y1VKRlVzMWZhUlhwTVg1Z3luZXc0ZVM0SEFHY3l5RGdRMHBFZWpYRDY2cklyUUtqa0k2VmZDZ2FqSG5penRjVGhGa3JBX1lQcFI4N2ktaFBvZU81bmhOYnVyY0dETXV4T1h3a0ZmeTNGUU11UjF2RkF0ODVJcG5ocFc5ckRXN2Q0ZDB0aHBnUzY1TTN0NGl2ZUJ1VlpSZS1IYnJ4ZjBnOUlGWWVkYkZHdGt0cTlFQzFSYU11N19FeUVTcm5r0gHYAUFVX3lxTE9KN0VKbXhqOVRiTS1mQXV5X0dBb0Rhb25RdnVpbG5IakladjhMTVZsbHZESlpUSTQ5ZExwNFc0alVGSVQ4Y0UtU1d4Um52dHpoaXR3cURWVGtKczJCQ1RQYXkxdmxTRGJIVDZxN0NmZFZWMTVSWXdTbHZUa2lEdGhnUzNXbzIxYmMtX3hScUhjNjFPdzZjejNicnpVODhJMEx0dldYRG82QUtxUjh4X3ZTTWhpLWVNMGFvM1dHSUNydEFlMkJ2aWY1THhHNVJZTGVlWFFWX3h4Mw?oc=5",
@@ -667,6 +715,14 @@
    "d": 1770710400000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "UpTik Outlines Platform Roadmap, NBFC Acquisition and Fund Structures at International Investment Conference at BSE, Mumbai",
+   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYUdVVmdIcXMtVy04VmN6azhPaXhXa01SZHdBTDBvSEZWR0VuSE50eEJmcG50YWhsOE4zWHJYX3hacFFKTms0VndMYXh5RDJhdWVPTzZHRlB6cmo1YTFGZGM0eXEyck1xSjBidEJrajF5QUZlYlBXTldVMlVpdE9qZFBaaGVCZ2NlelVSdTZmUEJPeUI4dDNBdWdfVXBSQ3NMakVNLVc3d2Rya3pGajJ2dmtTNkVaVEFvN0ZTNmQ0VWpELV91U1o2X01IMEpITjE2NzdjRzZlZHYwcGFyUHIxbGFXOEl2dzBIWEg0UGdERVY4ekZmRlHSAfsBQVVfeXFMTzdrcGtJTUdEenpWdkRaQWxnQlNkaHM3djJidnc4ZFFiZ0xXOS1KMmJqRk0tM0VnMG8zM28xWEZXa3lncFJlQXpGYVBSNmMyUDZsaWppMUhTcnZKdHNKTmw2QzlTbGdHSlVScE5lN3I3cUJ0QTNyWXBDSDhJd2VBZ3U5Qkl6U0RUOXpadjVjVmZmelhWTjFxU2ppclRNN0s1NFI0S3RTU2tHRWhBU3R4dFhGRDNUZXZCOUlqc01WM2NmR28xcld0cmR2el9peUF5LVAzNEFULXVsVl9XWFpfMGhrVXdOek5SSEZ6RWR1a0lVaGFKSzQ2b2kta1E?oc=5",
+   "d": 1770624000000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
