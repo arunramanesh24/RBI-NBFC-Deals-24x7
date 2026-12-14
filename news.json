@@ -1,50 +1,58 @@
 {
- "updated": "2026-12-14T04:46:40.716Z",
+ "updated": "2026-12-14T21:47:26.485Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 78
+   "items": 82
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 75
+   "items": 80
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 75
+   "items": 80
   },
   {
    "name": "Moneycontrol",
-   "ok": 2,
-   "fail": 0,
-   "items": 75
+   "ok": 1,
+   "fail": 1,
+   "items": 80
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 75
+   "items": 80
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 75
+   "items": 80
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 225
+   "items": 240
   }
  ],
  "items": [
+  {
+   "t": "RBI Proposes Revised NBFC Shareholding and Control Acquisition Norms, 2026",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVQ2el9aeXVINnNYZ1R1VjdKbUlMVExTeDdta0c0NGV5YmxXb1NXMXJqSFJjRjJNanM5Q05udTZMR1lSOHlYTHhRY1A0dmtLRndlSTJrSVlhajNWMmNWbnl1R2NxNjZDWGJsN3czb09XSUhxMU0zRVE5cXZRbHhZVU5Jc2hhWk4tR3JUMDlwMnVCUldwdHBvX1Q1WUtKQQ?oc=5",
+   "d": 1797246173000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
   {
    "t": "RBI cancels Certificate of Registration of 36 NBFCs",
    "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
