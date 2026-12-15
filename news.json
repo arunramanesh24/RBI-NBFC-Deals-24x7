@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-14T21:47:26.485Z",
+ "updated": "2026-12-15T15:49:55.225Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 82
+   "items": 77
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 80
+   "items": 77
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 80
+   "items": 77
   },
   {
    "name": "Moneycontrol",
-   "ok": 1,
-   "fail": 1,
-   "items": 80
+   "ok": 2,
+   "fail": 0,
+   "items": 77
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 80
+   "items": 77
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 80
+   "items": 77
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 240
+   "items": 231
   }
  ],
  "items": [
@@ -296,6 +296,14 @@
   {
    "t": "NBFC Merger Approved Despite Loan Portfolio and Valuation Concerns: NCLT Mumbai",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFJSRHlfSC02SWJPV3dTY2xPcVpOd2J1b2ZMSFQ5VjllSDBOVDJ6M3ZFeng5VTB5VDlnc2ZSSkZmWGRtMEdZWnh4bE5kYUtRb0E0M19LRFZGT0xudHd6QmFERDEwX1lYdGZ1aXd1YkMtWDFzYnRyaXBDcUpxMjViWW5QOTI0VHhLb21LVTdFYnM5dTVJSnJiNEtLOXlPM0V5R0ZTeg?oc=5",
+   "d": 1793865600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "NDL Ventures Limited gets NCLT approval for NBFC merger | Market News & Analysis",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNzBNRmE2RjBlSTdjNmNDYzdvU01tZmxUZVF6VXEwV3p2aHptX1VkcFRSN01qZ3ZGM3VrZVA3LW5WdVkwUlBWa1BwY3IwbTRuZHVZSnQyVS1icExOYWNnMEhRcFAzbGlwSVl5UU1pVk5pb09haG5qLWhXVUE1ZjM0clhiQmZmR084TEFuLTNOZ1FjOTBEZEFraG1zeFNVMVdaZGpFdnpHb1pnS05nOEIyUkhMM0pjTVUxQlE?oc=5",
    "d": 1793865600000,
    "s": "RBI",
    "c": "RBI / regulatory",
