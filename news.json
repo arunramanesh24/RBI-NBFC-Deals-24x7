@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-16T07:32:32.276Z",
+ "updated": "2026-12-16T18:29:04.049Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 78
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 77
+   "items": 86
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 77
+   "items": 76
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 231
+   "items": 228
   }
  ],
  "items": [
@@ -110,12 +110,28 @@
    "x": ""
   },
   {
+   "t": "NBFC investors face tougher RBI checks as indirect stakes come under scrutiny",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNak9mc3BDNndRYkZLM3lHVWtyNjJvN191VUozdnFBeUw5U2hWc3ZjcVByRmc2U1QzOUFFLVZPblE5TmZtakRxUFQ1LUxZQnBmV2tzcFVBUTZBUWROQzVCZ0U3X0NXaWJkUGk3ZHdJcnFrcEp1Q0VHaFRBMGdpdGw1bFpDbjVoeUQxTjUxa0JlSFVFM2phMnlaeWFLV1RiRjkzdVRtbDgwYVZxaFBHYnVoTjdLQUVoT2Zo?oc=5",
+   "d": 1796947205000,
+   "s": "Bloomberg",
+   "c": "Stake deal",
+   "x": ""
+  },
+  {
    "t": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
    "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
    "d": 1796922900000,
    "s": "RBI",
    "c": "RBI / regulatory",
    "x": "NBFC Sector has grown rapidly in recent years and many NBFCs have assumed systemic significance. With the growth, there has been an increasing interest in acquiring stake in NBFCs by investors. Hence, with a view to enhance regulatory clarity and streamline th"
+  },
+  {
+   "t": "RBI issues draft norms for acquisition of shareholding/control in NBFCs",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ0NKTHRqS0NfOURvcUYyMGpMZWJiYS12MlpLZG5CdW9YdXdwSVZZbEw2M1NCcVdvRWpJbFJ5dW5kVWkxOWRPNEpuNWlNeGU4dk91alByVGdDYzRIMGJ0THZyZ0hzTC01bkExWFcxRnV1QS11TTVjNHp6aEhyTXhCVzhDdVpSZWpNRTJHTWRBcHZqN2Y4MVJaLTE5NTJ5SExkcjA5c01OazFyRjVzMTAzZHV5ejlnQmg3X1RieEN5NnBIZVdtTFJqVnVjNnI1WnBRRHVuZHJacU9LeTFNQ1HSAeQBQVVfeXFMTUhtRnZhWjNXZ28yLVRLVl9GZ3BoaUxiNk9VTEtaci01OTlyZkZmZnJ1WkpMOTREMmo4VXVEZ204STd0ZTFoTVBwUlBVZWN3QjFuWFNfelBFbFkwM1RXS1FvQ085UUU3d3h1R0RadjJwVE5hRTU1VHNEaUZFakRFN1lVMzkyT1IzMFBYV1Zjb1BRM2VPNG9FUmdTYXF5djBfWmdzUUo2M3JKNXBkV09qbm5ueDR5RXlBNFpYQUN6NjR1RVhCakdyYjBGZmFWYThZekVFeTVwQ2pNWU1sU2Fmd0haVmVF?oc=5",
+   "d": 1796917492000,
+   "s": "Bloomberg",
+   "c": "Acquisition / buy-out",
+   "x": ""
   },
   {
    "t": "RBI Seeks Public Feedback on New Rules for NBFC Acquisition Stakes",
@@ -262,6 +278,14 @@
    "x": ""
   },
   {
+   "t": "Mahindra Finance in talks to acquire gold loan cos: report",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzBISXpIT05XNmFhZXR5TzhzRkpyTlNlUUEzZWE2ZXFPZGY3N3lFVUQ5VFJwTGtGTGZBcE9DN3BEVFAwTzhjZi1NNHFuSWZwbVlzSDl4QWpoX3k3cHlFbFREck5JNlExTjczM2w5bWZVazlxb251V21zZXJIRHVpazRkTkxvMnlEbmxDS1pla0JLOHkxYUc4am5fMEhTUWs?oc=5",
+   "d": 1795420800000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
    "t": "Vista Confirms ACEP Microfinance Acquisition, but Ownership Changes in Cameroon Remain Unclear",
    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeWVSSHl5Z256LWdNOTg2S1I5ejNqcHpuZmMxUnB3a05LNVNLTzJwOWROVzBzR3ZJOVdFbDVVN3lIXzMyNFFENFlmMFRXb193aERCM2pxVWtBLVY0OHFOU29Db1gtcHlONE9hbzZabUtWNzFIQkhpMzlMQk9fQnNDeHJmdHlLRERzZHNqajV4VjFGMl9XZEd2X0pSR3Btd2ltcEFOSDgxWXFEVG84M09SalFHcmhVT0ZIWGhLcmNFUzJrNHFMZnJ0YnpwZkp3R0Rhak1ncE9GN2JlNzZCM2hSUQ?oc=5",
    "d": 1794584191000,
@@ -305,6 +329,14 @@
    "t": "Blackstone set to acquire 15% of NBFC IIFL Finance for Rs.5,000-Cr; Fairfax to exit",
    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWXVmblRYLUNtM0dWYi1nYUNJMUxBdzZENjdGakp6VXd4MkthVG02ZThndnVNeWNHeFg3YjVwLTJ1R3otLWd5YnR4Y0p6T05iTWJKeENxMlZaNGtndDZxQk40eV9ydmxyU3V5Z3pSMldHdXRwNG9BZEFlTUFNei1KWmJQQTY1VzZNRk1OZFFGMmt6bFBwalpKY0N5T0JfVkVKdm9iQVNMOXhDUXRYNVJmV3dsaVNfektZYmtRc2JCOXJOb2t1eDQ2eGFZZUt4U1FNdmdn?oc=5",
    "d": 1794297600000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI Nod Mandatory To Takeover, Acquire Control Of NBFCs",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTk50Wm90TThNdEVqN3BwSHlFYWdNRWJQVFBoWVdNVlIwbmJGaURENlBWQW1BN2hTVnVSWmpXTjdjam14MEYzN0FrUmVVNURyY0hNVmpDWlk3RmRiRW9RN21mMHY3UXV5UXpPZmdPckhLVEVqano5NlppUVdNTkp3VHhTUFlmQmRnN1J4TFZ5cDB3RjNhRUdFa3l2SVBmcTZjcTg4Q1pXTVhnTjFLdnRTRTBFeDRXTFdHTFE?oc=5",
+   "d": 1793901470000,
    "s": "RBI",
    "c": "RBI / regulatory",
    "x": ""
@@ -534,6 +566,14 @@
    "x": ""
   },
   {
+   "t": "Godrej Capital enters gold loan business with Kanakadurga Finance acquisition",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOUZWOWpwSHVGdEk3MXhPaGxnS1B6R2JHYXdhdk9RV2trMmFQY3cyNnNBaXQ5Sk1vS3lvU2ZGbzAzT2tGRTdxd3ZTT2daRnFuTTgtZmhxc3NNbmxEUVU3ZVNxWmQ1VFJ1WUZkaEN1RjdSSi1wajhod1kzMDlEZmRFNVNueUdpYWFHTHNndFBiTnpnOGVvcXREYjloMi1wZjlnd2VtcTdzWEVvUktyanRlV3hscmtiQWJDN1d5alZlNTE1aUIwRS1qZnByYUVhc0UxaWdidEg3b3hpVXJhMl9acUVVems4Qzc2M01iNtIB8gFBVV95cUxQTEx2N1NaM0FoaEFaTmxKckZ4M0RyVFR2Q0RMcGQ1X2llU3l6ZTQxbFBYNUZwaDU1UDBTY1R0NDkzTGZuNDl4Xy0wb054cVdPU0FMNkhPOFVXUFp3Ym9MdTVXQmhvSVFVTmZlS2ZxV0hhalZIdjE1UDB1N0FKdWdSR3VZMHgtM2x2OTBiVWhZYXRMRkVibDdfZ01qZkgzTXhlM0ZPSkl5S2VtX1RQa19NTUNiY09qeEk4UjEzOHVOQXA4YVNpMVZpNERxR2RKUjIzR2F2aDFSTXVnTHZfTEpBTlFjbHZiQkVPRU13cUZKSC1vdw?oc=5",
+   "d": 1784703600000,
+   "s": "Bloomberg",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
    "t": "Tata Capital to acquire gold loan company Yogakshemam",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3hoLVBiVTZhckFzVUtobURSMWlrdktWaE02YmZCU1ZrOXJjbHk1ejhaeUFINkpaRGpDYWNRZWdwU1A4dXVRUGNtRUdmWVVsbC1sajBwVXdXdDFXWFg5dHhZcTRCMFVINEdDaFpmZGhENE1vdGVCdWk5WU9pOWV5N1ZpQmJyUkxLOGRaS0ZuMTI2d05SNnNHUThKWWs2TldfeGRhcTFlUk82MEZ6MVFN0gG0AUFVX3lxTE9FMzA2V2gxc2tLVjR3ZFplZkdBS2VqRFJhWVl1TmNFdjlSeEFLVHY5cV9SRkE2bkgwbDh5bko3dXZ0TzV0RFpvQ1Y1OTdSaFhjNUdmVUhhemxjTllkUnRwWGNVNHk0Sm9aaDRTVDZFcFlMdVk0eV94cnRha1ozUjQ1TGxJSjVqeGdCRjBQcU80WklGM1g3elBHWkswMkhlMjNsVTFYRm9GalZZSllTajNYUUZxdQ?oc=5",
    "d": 1784012400000,
@@ -686,6 +726,14 @@
    "x": ""
   },
   {
+   "t": "Moniepoint Enters Kenya After Acquisition of Sumac Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdmdmck5LNjBJenQ2SzZ2MnRaZmRTRUE0RWFKSU0xUVdwNGdPZzBKY1hXZktvQmloWUVyLXRoUXlRWk9kNnBxaXNnTklwRnpYOXZpZTU5dzB2Nkt2dW5RZVVtWlVpRzRFQzdSdkRudmJHYzE1LWlvUWprN0VIX1JlVGo1Wm5fTFN1M2NWdUx2NXpxXzBfZTJn?oc=5",
+   "d": 1775026800000,
+   "s": "Bloomberg",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
    "t": "Piramal Finance AUM crosses Rs 1 lakh crore, eyes microfinance acquisition",
    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNak9nZnJWM0QzNkVzcGwtaGN0UGtDcXhXMk5RVXRNWGF2c1JoVWc3eFhmbWFlZmdpTURUVWJ6U0RpeTk0aW43MDEtNEF1d21MbDBONG1UTVphQWZRRmhwY3lJdmg3YmdkSGxnZGlfQVItdUZ6eWx6QmFPY0QtdmFQU3F5YnpEb2hLMHQzcWlWakhEaXV3eElfVTRjU1ZISzBiWW1kZzJ4elo5QzVLWFVncGQ1S0Jja2s3b001dVNrUEI5RjBJU3NPWHNqZUZOLTFSSDZ0dHhvV1VHMXFXVVHSAeQBQVVfeXFMT0M2ZVAySGtEZTRxa2JVX3RDdm1zSDI1WF9DMVJ0NTA3MGYtbGZ6dURHM0Z1ZTNMQ0pxQ29PLTlCYVdGaTFrSEJtSVU1YTZIMDFPTlJ5eS16SXJVZ3VKbVRyLTBXNWpHcmRUcjlHcWZXaWw0ZWJHR1dPWjE0Q1d1dVFqY3JtazNXZlhsZjhiN2xnaFdwamxfR2JXNjQ1MGI1OHRWUUdTNURKUnBNWnZ2RndBV0xYSkVLdGFjY0hLWmFfajQxVUw5VWNCVFJLVWdXc0VSQTIxMXFSLXBfQmxtMjAwSWxW?oc=5",
    "d": 1774940400000,
@@ -766,6 +814,14 @@
    "x": ""
   },
   {
+   "t": "NBFCs merger to enhance capital strength, extend financing to multiple projects: DFS Secretary Nagaraju",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSEtYWURqNkIwNDlzNkR6Rkx4TE8yRFlHMlJxWExOblJTY25HSlNOOVhFV1UzeGpVaC1WLWV4OEJfZnl4Um9uOGVVc2VQS0UyajJRQVFTSGNQQVdZLUtvRHdvN2ItS3FjWmhFa0ZoTF91OUhkbGVuM0lPakw0Qlh2U0drajdQMV95b2E1UGlSRU5jQUZtazU2TnpPb2VyNjlCTktiN1VHdVBQUkl4VVlYbWozTnA2T3YySUZZV1ZjSFozMHVmU1FrdG54LUp1eFF0NG1iU2swTlh6VHU5RWppUGk2dHJVY2xf?oc=5",
+   "d": 1769932800000,
+   "s": "Bloomberg",
+   "c": "Merger / integration",
+   "x": ""
+  },
+  {
    "t": "Paystack Enters Nigeria’s Banking Sector Through Microfinance Bank Acquisition",
    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUVGSkRGQlNHVmFLQzZjaTRnNVZJWnRRQlY3emdXSzctdjZsZGh0MTctejNIMko5MDVIblZ3cHBNZ1pRMEVLNG9LcGd1THROTWRLU29YRG5xMDNDal9tMUE0U2c4THNYUTA3aWwzVWdMNDRUSHBXRnVkNi1uLXNrUWhtTjVnR2xNOTVrT1VyTTNaM3lvLXJ6SkdyRk81dlBLMUNzWTQwRTg2TWM?oc=5",
    "d": 1768550400000,
@@ -811,6 +867,22 @@
    "d": 1768032000000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "LKP Finance to Exit NBFC Business, Bets on Fintech With Gyftr Acquisition",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVjQtdDVzNUZFNHFOV0tNNkZKbUlWUUhtT0Y5aUo1TjU1bW9PeVgzbFNrNlQxakRTVjZnQm9DVjh0ZGpWdFZ0REVKUTNTeGQ2ZjQ1R1p2SWd6TzhCeU1FdXVvX3hGM2tqa2VWMFZITVBLVENqQ3FiWlk1ZGh0di1Ma2tuVjkwZ1VqYi1MYlZ0RS1EckozUmt0b2xPZWlyaEpBelN4YjVZS0hHcGdJNExQSllxbXRHZ9IBwwFBVV95cUxNRmFMc2VDcTYzSGM0cEZGVmhrb1hLeWczdDZiWlBhS3A1TVY3dUxJbzhMV0RPMy1NcWxFMmNKcGRSdUlHd1V6ZXZ1ZXlYUDlRNnJZTmFzU3FoTC1DYUdjOW9qTUE1RVVuVHN0aWVncEExNmNieUtqZF9xTGMyeGtQaTMxUzI3cWVYd3N6TVBMNWY3V0ZkYWUxTHVocUFNZnpCbVRjWkRxaFE5UTBFcXlvVktubEg4SG9RT25JU3lPSnZWN2M?oc=5",
+   "d": 1767772800000,
+   "s": "Bloomberg",
+   "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "Avenir - Sammaan Merger Gets CCI Nod: Foreign Investment And The Future Of India's NBFC Market",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWUhqVWRfQUpsbHFJZGJMTDdoRkZWaGJJRmJDaVRBbFhTOFJ2c0s5ZjJhNmxtU2dEU2NpUEZVcWpIS2hoVUhRbTNnWTZzSDVkMG1JMHdDbVMzUUxWeVFUUXhiODUzVTRLUy1MWGVIMFVFcDdvdVN4LXk3M05YOHY5RW9pYTQ1YXc0ak5DV1NDdEJxc0tCX3BXX0pFdHdiM3d1c3BvU3dkdUVHc21QX09oWTNOZjdhRTl3T3ZraG1HS2hkR3ZpeW1aM19CZ21DMWNYUUJlc3lJY2pfRFRnS3R6WHBVd1BYNURIY05Yc1puZ0U3UQ?oc=5",
+   "d": 1766736000000,
+   "s": "Bloomberg",
+   "c": "Merger / integration",
    "x": ""
   }
  ]
