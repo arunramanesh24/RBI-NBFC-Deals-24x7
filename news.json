@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:43:43.834Z",
+ "updated": "2026-12-17T22:36:27.201Z",
  "sources": [
   {
    "name": "RBI",
-   "ok": 2,
-   "fail": 0,
-   "items": 75
+   "ok": 1,
+   "fail": 1,
+   "items": 0
   },
   {
    "name": "Bloomberg",
@@ -17,31 +17,31 @@
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 77
+   "items": 80
   },
   {
    "name": "Moneycontrol",
-   "ok": 2,
-   "fail": 0,
-   "items": 75
+   "ok": 1,
+   "fail": 1,
+   "items": 0
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 80
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 77
+   "items": 78
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 233
+   "items": 238
   }
  ],
  "items": [
@@ -387,6 +387,14 @@
    "d": 1792566000000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "Premji Invest, Norwest, Lok Capital invest Rs 1,000 crore in Vegafin, to acquire majority stake in Bizloan",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZk9xS2hTR1pCZDBTQ0pFV2RSM1pOVjc4UDYwS3p0VE8yTjBaSF9JN2xvUmZQck1CLWZ3X0hDYnM0elNrRDFtUkpVWmR2OXBYTHRCSlJZNmFuTkxnTWpqc0MzNHR3YkhDZ3lTcHUzaUEzejRpN1BXTmR2bXJqMTJKcExwREtWaUt2R1pmTVYxYTlVTlhoc0JiMVkzS1JGM1pjbEN3c24xSGpQMER1ZzRJUHg1d2p2c0JhWER5N3pLN29vTGl0bWg1WUxnNnRFb0Q3cjV6UjFGV2FSMGU0VDhqcVpSUGd5WUpFVGw3Nm9ZcmZDd9IB9wFBVV95cUxPWjdDdWFqcVBKSVJxa0RWb0hVMTZvLWl2cVBzbVFLbGpiSzEtbUNWYjItZks4UGUyWHVkZnpGYVNNTmFxQ3hMWXF4ZmlEeVd1X0t5dDJmRlI2YzF6cTA0WGxSSUtoZDQzUXFNam1NaVBESlZ6ZUtmVWNtOEZ4azd1UmtuM0dIX25VOXNrNEpLQXRqMkFlUUJUVm5rY05lVDAwQ0xHV095TmQ0YkhUeEtIQl9FS1ItTVNOR1JQXzYxSGtHVTd1c2txaEx2NXhGd0NhbThyZ1BhTnZpSHRaTHAyeloybEFQWGd6LUhYZlR3UVliZVg5UUZr?oc=5",
+   "d": 1792566000000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
