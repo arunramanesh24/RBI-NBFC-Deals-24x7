@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:38:44.843Z",
+ "updated": "2026-12-19T23:37:16.186Z",
  "sources": [
   {
    "name": "RBI",
@@ -29,13 +29,13 @@
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 81
+   "items": 82
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 80
+   "items": 81
   },
   {
    "name": "Wider web",
@@ -675,6 +675,14 @@
    "d": 1779865200000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI accepts 2 core investment companies' applications for surrendering registration",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzI1cW9xWDhPcUZmbVduM1JZNG5IdDJHYTJ5b2RYTVRfMWFfRUYwem94X2J4N3ZOWXMzN2Iza001QjI4c0pVQzFpcy03cEhaNFBmRzRKZFRHd1o0V25FZ1BGdG9JMlVyMFdKOHQ3dUY3Rlpzb01UekRzUzFhR29XeU1oWVR6SThpSjdBRmk1ZUtNblRPdG5PWW9Nck5wdkNEX0dOS3BqcWtCUm1HTEt6LUZrN1hQendJcGI5TXpUdzR4NmstSEgzSlUyRG9WZHluVTBF0gHYAUFVX3lxTE5Qd0l2ZE56R0FiY01TNTVJeTlwSDNrTXh6SjMtQ2ZJT3pUTmRVYkxPU1J2djJCN29HbWpjV1c0LVc4NHpOWjlWR2pUWk1CeGtCek1vQkcyZlBzbjE2a1RyeGpCelhOeHhxelJqOUt6bUZOdnBkNEV1UUFQbi1WMTR4dHZ3MGJ3S00yNWZUWWFmeXMyVTVLNnVSSXlkTnhhXzBjV3E1dXdDRjdfd21tTEk1LXRvdHlYcWphN3pvVkt3REE4UFNKWDFaS3hfRTFaZlFDbTlaWUYzag?oc=5",
+   "d": 1778828400000,
+   "s": "Mint",
+   "c": "Stake deal",
    "x": ""
   },
   {
