@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T01:46:35.476Z",
+ "updated": "2026-12-19T07:07:17.243Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 77
+   "items": 80
   },
   {
    "name": "Bloomberg",
@@ -29,7 +29,7 @@
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 80
   },
   {
    "name": "Finshots",
@@ -41,7 +41,7 @@
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 235
+   "items": 240
   }
  ],
  "items": [
