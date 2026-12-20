@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-20T08:48:43.113Z",
+ "updated": "2026-12-20T14:55:43.140Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 76
+   "items": 78
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 76
+   "items": 78
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 76
+   "items": 78
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 76
+   "items": 78
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 76
+   "items": 78
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 76
+   "items": 78
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 230
+   "items": 234
   }
  ],
  "items": [
@@ -667,6 +667,14 @@
    "d": 1780642800000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "The relative value of Housing Finance buyout by Britam",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXl1bEdrTDJ3dTdJSWtRXzFJekZDODRNTWFTX2luNkZZNkVhU1BLOWtjejItZjNjNjg3c3lXMlpOTFZ5LWFBSlU2cHVfR0NyQ0JxQ0RLMFFGS3RUM0pnVzE3X0gzZW9HZ25ZX0I5ZzNmSjc2Q3NGQUtsSUJ4a05xRFlKYVRSMGRhTEhjVzB3SVFsOTJiT1ZEQUw2NzFKTm5xRUdtUVpSRHloMXF1LXFuejhGYmhmUTZSQXln?oc=5",
+   "d": 1780642800000,
+   "s": "Yahoo Finance",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
