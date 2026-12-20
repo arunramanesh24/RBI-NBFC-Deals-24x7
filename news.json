@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:55:43.140Z",
+ "updated": "2026-12-20T18:57:38.819Z",
  "sources": [
   {
    "name": "RBI",
@@ -21,8 +21,8 @@
   },
   {
    "name": "Moneycontrol",
-   "ok": 2,
-   "fail": 0,
+   "ok": 1,
+   "fail": 1,
    "items": 78
   },
   {
