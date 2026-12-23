@@ -1,50 +1,58 @@
 {
- "updated": "2026-12-23T03:48:12.162Z",
+ "updated": "2026-12-23T11:00:25.693Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 82
+   "items": 81
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 80
+   "items": 81
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 82
+   "items": 81
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 80
+   "items": 81
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 82
+   "items": 81
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 80
+   "items": 81
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 246
+   "items": 243
   }
  ],
  "items": [
+  {
+   "t": "Mobilink Bank announces intention to acquire 82.51% stake in Apna Microfinance Bank ahead of proposed merger",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLUxiUkpsLXZuamdTVFJ2a24yT0pqT3FkY1U1OXZTMEdGUGZBazVzeGFXWWFmYzU0THNVUUg0M2Ryd3pqMzRtTFF3VUpNNHM1Q2VVLTFiNGROX0trQmhWTEFnakloSTg2SXcyUXhwUUp3eHg5R25DUDI1eUtSMVFxeF9uaUhBNGw1YXlKajVRQ1F5aFJGQ2ZsUEg2N2ZOdlRLQVE0TWpuWE4xS3JqWUh5WElvODcyMkFRdUxNODNZN0NzVEcya0Z1bjJnVnZzcnFqRmlwbjhLVGlla2p0bmlnQVFGb2taLWs4MnBUMUtSVXBOQQ?oc=5",
+   "d": 1798021605000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
   {
    "t": "RBI Proposes Revised NBFC Shareholding and Control Acquisition Norms, 2026",
    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVQ2el9aeXVINnNYZ1R1VjdKbUlMVExTeDdta0c0NGV5YmxXb1NXMXJqSFJjRjJNanM5Q05udTZMR1lSOHlYTHhRY1A0dmtLRndlSTJrSVlhajNWMmNWbnl1R2NxNjZDWGJsN3czb09XSUhxMU0zRVE5cXZRbHhZVU5Jc2hhWk4tR3JUMDlwMnVCUldwdHBvX1Q1WUtKQQ?oc=5",
