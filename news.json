@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-23T22:38:18.174Z",
+ "updated": "2026-12-24T02:57:31.608Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 85
+   "items": 84
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 85
+   "items": 84
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 83
+   "items": 84
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 83
+   "items": 84
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 85
+   "items": 84
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 83
+   "items": 84
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 251
+   "items": 252
   }
  ],
  "items": [
