@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:49:52.890Z",
+ "updated": "2026-12-26T13:51:38.659Z",
  "sources": [
   {
    "name": "RBI",
@@ -21,8 +21,8 @@
   },
   {
    "name": "Moneycontrol",
-   "ok": 2,
-   "fail": 0,
+   "ok": 1,
+   "fail": 1,
    "items": 80
   },
   {
@@ -39,9 +39,9 @@
   },
   {
    "name": "Wider web",
-   "ok": 2,
-   "fail": 1,
-   "items": 160
+   "ok": 3,
+   "fail": 0,
+   "items": 240
   }
  ],
  "items": [
@@ -907,14 +907,6 @@
    "d": 1767772800000,
    "s": "Bloomberg",
    "c": "Acquisition / buy-out",
-   "x": ""
-  },
-  {
-   "t": "Avenir - Sammaan Merger Gets CCI Nod: Foreign Investment And The Future Of India's NBFC Market",
-   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWUhqVWRfQUpsbHFJZGJMTDdoRkZWaGJJRmJDaVRBbFhTOFJ2c0s5ZjJhNmxtU2dEU2NpUEZVcWpIS2hoVUhRbTNnWTZzSDVkMG1JMHdDbVMzUUxWeVFUUXhiODUzVTRLUy1MWGVIMFVFcDdvdVN4LXk3M05YOHY5RW9pYTQ1YXc0ak5DV1NDdEJxc0tCX3BXX0pFdHdiM3d1c3BvU3dkdUVHc21QX09oWTNOZjdhRTl3T3ZraG1HS2hkR3ZpeW1aM19CZ21DMWNYUUJlc3lJY2pfRFRnS3R6WHBVd1BYNURIY05Yc1puZ0U3UQ?oc=5",
-   "d": 1766736000000,
-   "s": "Bloomberg",
-   "c": "Merger / integration",
    "x": ""
   }
  ]
