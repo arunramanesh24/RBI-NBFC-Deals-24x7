@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-26T22:15:39.451Z",
+ "updated": "2026-12-27T01:44:10.053Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 81
+   "items": 80
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 81
+   "items": 80
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 81
+   "items": 80
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 81
+   "items": 80
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 81
+   "items": 80
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 81
+   "items": 82
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 243
+   "items": 242
   }
  ],
  "items": [
@@ -291,6 +291,14 @@
    "d": 1795420800000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "VEON's Mobilink Bank to Acquire 82.5% Stake in Pakistan's Apna Microfinance Bank",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbkw1Q09BVnNPSkI0WF9jXzI4dm5ueWFHZGNQZ3lLVXgtbllraF9EZUlnQlNGZU1QdHNXTXJYa0F0OWxfbzEzb0pTLWE0dTdIb1cyUGNVaHpJdTBOZW9SbkJqLUlMUmVvSldiNUZMMEVkUklha3Y5ZklWbXMxTjhGNlg3a2o5aFhQb1VUNzlYWlJvanZ6Zkt0VEh4czJhWG1rNWZaeGxjb21VVzVGWlExU012VU1pMFotdXdrbVFCYm1rSU00QUVZSFNYd1c3WnNTcmVtVGhLUQ?oc=5",
+   "d": 1794729600000,
+   "s": "Finshots",
+   "c": "Acquisition / buy-out",
    "x": ""
   },
   {
