@@ -1,50 +1,58 @@
 {
- "updated": "2026-12-27T01:44:10.053Z",
+ "updated": "2026-12-27T07:55:51.406Z",
  "sources": [
   {
    "name": "RBI",
-   "ok": 2,
-   "fail": 0,
-   "items": 80
+   "ok": 1,
+   "fail": 1,
+   "items": 0
   },
   {
    "name": "Bloomberg",
-   "ok": 1,
-   "fail": 0,
-   "items": 80
+   "ok": 0,
+   "fail": 1,
+   "items": 0
   },
   {
    "name": "Yahoo Finance",
-   "ok": 1,
-   "fail": 1,
-   "items": 80
+   "ok": 0,
+   "fail": 2,
+   "items": 0
   },
   {
    "name": "Moneycontrol",
-   "ok": 2,
-   "fail": 0,
-   "items": 80
+   "ok": 1,
+   "fail": 1,
+   "items": 0
   },
   {
    "name": "Mint",
-   "ok": 2,
-   "fail": 0,
-   "items": 80
+   "ok": 1,
+   "fail": 1,
+   "items": 1
   },
   {
    "name": "Finshots",
-   "ok": 1,
-   "fail": 0,
-   "items": 82
+   "ok": 0,
+   "fail": 1,
+   "items": 0
   },
   {
    "name": "Wider web",
-   "ok": 3,
-   "fail": 0,
-   "items": 242
+   "ok": 0,
+   "fail": 3,
+   "items": 0
   }
  ],
  "items": [
+  {
+   "t": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+   "u": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+   "d": 1798339282000,
+   "s": "Mint",
+   "c": "Acquisition / buy-out",
+   "x": "RBI has approved Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance. The deal will expand Cred's presence in regulated financial services as lending AUM crosses ₹23,000 crore."
+  },
   {
    "t": "Mobilink Bank announces intention to acquire 82.51% stake in Apna Microfinance Bank ahead of proposed merger",
    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLUxiUkpsLXZuamdTVFJ2a24yT0pqT3FkY1U1OXZTMEdGUGZBazVzeGFXWWFmYzU0THNVUUg0M2Ryd3pqMzRtTFF3VUpNNHM1Q2VVLTFiNGROX0trQmhWTEFnakloSTg2SXcyUXhwUUp3eHg5R25DUDI1eUtSMVFxeF9uaUhBNGw1YXlKajVRQ1F5aFJGQ2ZsUEg2N2ZOdlRLQVE0TWpuWE4xS3JqWUh5WElvODcyMkFRdUxNODNZN0NzVEcya0Z1bjJnVnZzcnFqRmlwbjhLVGlla2p0bmlnQVFGb2taLWs4MnBUMUtSVXBOQQ?oc=5",
