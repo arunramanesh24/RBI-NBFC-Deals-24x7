@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:47:26.844Z",
+ "updated": "2026-12-29T19:17:19.282Z",
  "sources": [
   {
    "name": "RBI",
@@ -21,15 +21,15 @@
   },
   {
    "name": "Moneycontrol",
-   "ok": 2,
-   "fail": 0,
-   "items": 80
+   "ok": 0,
+   "fail": 2,
+   "items": 0
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 93
+   "items": 80
   },
   {
    "name": "Finshots",
@@ -39,9 +39,9 @@
   },
   {
    "name": "Wider web",
-   "ok": 3,
-   "fail": 0,
-   "items": 253
+   "ok": 2,
+   "fail": 1,
+   "items": 160
   }
  ],
  "items": [
@@ -723,6 +723,14 @@
    "d": 1780642800000,
    "s": "Yahoo Finance",
    "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "Lagos-based firm to acquire 78pc stake in Sumac Microfinance",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdnRiRzhfTUY2cngwRUNUc2RPZWM2ZWNxRXNyV0pGaktza3R1Q0dGWFY2ZGxyNDhpR1piQlk3anVaa1lpQ0s4eDRJa1RRTkFkeG1xZWs1QXR0eEp3YllGRXV3cmRHWmx4Ymo5ei1jYWJPcHN6al9TVU96QTBDaGRheW1VTG9zRlhqUkhQekRucVp0V2s3V0xiMllGS0VGRHRBdmFUVU5mX2tQX0RKWWlCdHMzTF9YRkNqa2xBQjgtNDdfTUJldkE?oc=5",
+   "d": 1780556400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
    "x": ""
   },
   {
