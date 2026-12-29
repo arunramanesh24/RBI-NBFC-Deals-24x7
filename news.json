@@ -1,50 +1,58 @@
 {
- "updated": "2026-12-29T03:48:22.178Z",
+ "updated": "2026-12-29T11:47:26.844Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 81
   },
   {
    "name": "Bloomberg",
-   "ok": 0,
-   "fail": 1,
-   "items": 0
+   "ok": 1,
+   "fail": 0,
+   "items": 80
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 79
+   "items": 80
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 80
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 93
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 79
+   "items": 80
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 237
+   "items": 253
   }
  ],
  "items": [
+  {
+   "t": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+   "d": 1798564200000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies &ndash; Branch Authorisation) Directions, 2025 (hereafter referred as the &lsquo;Master Directions&rsquo;), on November 28, 2025 (updated as on April 15, 2026), which inter "
+  },
   {
    "t": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
    "u": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
@@ -67,6 +75,14 @@
    "d": 1797246173000,
    "s": "RBI",
    "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEFwVXphZWhNWklzczEzRUoyUjBxdUt4a1F0MDhiZ0dveUFYY0l4SXR4VWF2WUJoR1l6V1MxTHhOaDF3d18tR0c3UXpkZHRuZTN5X3prZlBfZWtyTEhSZXN5Rk5sVTJKU18zMjlhekYyb2NOZU96UDdmQTQ4Y0dNakY0c2Mtb1lKQWxOcjhJRmFVejVYUjFrdDhTbE50cnp2eVIyc2RjQllScXd5X2tfemdNNzVsLUZJYk5RX0NDel9OYXQwWjBQUW8tZEtqR1QzeThuQm1kNNIB3AFBVV95cUxQVi1LRmZIdkNWTG9SNEtzOGtYRjgtcG9EOWRIdENsaFIwbjNJT0R3Q1puTkprRU1BcU11SmlPZ0FWamMtNkJoYm9aTnZueVlwWVpGbm5JUHBESHZsbGFjeWIxLWVXSTlrUUIwV1F0UVRtcDNFVTNpNXZmd1lMTTExYmc3cFBpUmxxM2YyRlY0YU5jZG44VnN2QlQtdHVPbzBCRmVSU2piODVydS1vNE9teFhpOG9CVm9GbHR5WFM1REJtTkVONWl3anlTc3NmV3BlanBKWlQtWHVzMDNk?oc=5",
+   "d": 1797062400000,
+   "s": "Mint",
+   "c": "Stake deal",
    "x": ""
   },
   {
@@ -153,6 +169,14 @@
    "t": "RBI Seeks Public Feedback on New Rules for NBFC Acquisition Stakes",
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNODNrNTM4dmphMU1WT3JDY0NfRTNJaTJxd3Z0bXo1bzUzVm40aFZrSV90RWpRaC1mWlFpQkJTbExDQW04cG1oZnFDeDQ0RzAxcnZQOHdHV0NwdjhPNUZxczh4aVRnaUFGMThSWWZVQ2JDQ2xZOG1JUEp0bVFIWVNLN1lldFlsRkJCZmQteld1T2ZSQ3BfM2RhdHBfNzlaalZHb0JKS0gzQlhzWjNxWDhLdnBUN1hrNDZ1YkF3ck8tM2hyX3BtWmFj?oc=5",
    "d": 1796909410000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
+  {
+   "t": "RBI releases draft amendments to NBFC shareholding and control acquisition rules",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTlXZ0ZlV204NkhlQTlqMl9EaW9tRGtPNzlXQ01FdjNLcVEwSUZvTDU1RnZyUkVuZmpRTldrVlpySG1wTkdjQ0I4a2pyVHFxcTFlalN6eEJNS3ZPUmFMcnhsLUNUd1B6SExHYzBGQy1lZVVpNlV5MU5NQ2pGZTFwUzBWNTNybzBSeFlteVBFUlpPbFpJRTBONGQ4elVhUVFyeHFnSy1qd0k?oc=5",
+   "d": 1796889600000,
    "s": "RBI",
    "c": "RBI / regulatory",
    "x": ""
@@ -830,11 +854,27 @@
    "x": ""
   },
   {
+   "t": "Mumbai News: NCLT Clears Mirae Asset NBFC Merger Following RBI Directive For Consolidation",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLVVUVkVELTJUNnBhNndJWWVyNnpFYW1kV09FVEgxdkktbEtGaFg0OHNyRHpFSUxqTk5QT1NUSFVtNWRfYUlfTTFQRDVBRmNVb0N1bUlNM1dsT3RKMlppYmF6T0ZaM2ZkQmZNRVNYUTZ1QjB5MGxPWXQxSi1fOGRNaWNyTjZMejhsaGpuUDVDM1VfYS0zWjFHcW50YTRPTXJibHc3REtVS1dNRkZBOVd6ckVmd05IOEtFSThSUXdJdXUtN2RLcGUw0gHMAUFVX3lxTFA3aDI0dnpjZzFuVk9aLWYyWnd6aFAxWUxUY3ZnQ3ZWX1Y0VXRhY0pTTGd0cWVwdXFoanRNRGo1NG5Vd1hSNkxzMWlGWFlHeWVtUnpOb3JHQmI4aWFFQ3cwYlhLcURNdWRleGlnemxCOFNMVnE2NmVBTFdUUEpqaERfZndVeWlqMmVyM2cwODF3TmZSX1lTVnlvbEpQUFlvT0NTZmRsRVgwRnozRUp3WVNMV3NBM0gzQ3NLUm9JNEF5dkVHN2JVSUM0RDhraQ?oc=5",
+   "d": 1772006400000,
+   "s": "Mint",
+   "c": "Merger / integration",
+   "x": ""
+  },
+  {
    "t": "Pine Labs Completes ₹13.9 Cr Acquisition of NBFC-AA Agya Technologies",
    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzBPVW14SlhjS3JCMmNtc0lXU0QwSmJVOTUwT1JLUTV1NlRQWWZPclNiYWxkYlNlNzQ3QmIyS2ZybWZ2c09Ud3FoRGszUDVCQ1BQT2tBQzFtLUladnhveEVXcXd4Z0xfa1ZIdFlqV2JXNHo4NVVPTUcwc212MFVRcE1ha3k3eGJnTGpFYktVWEdoeFJXM0xmT25FWXZPS3paZGN4M05EdmtKRXJo?oc=5",
    "d": 1771574400000,
    "s": "Bloomberg",
    "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "Tata Motors Finance, Piramal Enterprises surrender NBFC licences to RBI post merger",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS1k0OE4zVEY2RExCNFkxd2MteS03NjRzSUxQU3hXVTNwS19KeVpDU09zcWstcEJITVdDbjBQNHIwekkwTS1EODNhbWVkOWpudlpOQ0p1c1pzSkVZZ0hZeFo4d3BXRnl3Umw4Q1gyNHFyOHRlVVZSTEtUN2lOOHFsVUNvRWd6MEVUajc2YUpqVFppMzh3Rm9wSTk3RlVjcW00ZlBzWWc4b0VyWTZMYmxsUzZCS3MxWHFvaHUyT0YwRHFzWWRXaV95Z2x6cUhKRU9rQXJZSzN6cjQtbzZ2WXpfUXQ3ZjRFdm5HQkhR0gHwAUFVX3lxTE51QmVLZjhrdmFuaDZwb1lfTmJpMU5EVjVYVGdBU3FVcFlnUjBVdExZdGtwdHI3NlBTZktWeGJtQ3U4N3B2SFdpSjdTZzY5Wkk4SjBXVWRUTHdfc1NPNDdodTI3MHcwam5pOGliNERoaG9Lb2pPSWRDUll2SmZrU19mM2JNMkNTeEpzNFFrNTloTlJFVHc0OXlLWFEwNmVGMzhra0hlSHI3LXVSaHZiZ0JndUhiTGtGOWNPSm56a2RYVzFEYUJpNzRkRjRLdVJtU0p3bGpzajNmWGRGNkNJWTFLekduQ19xMURRX3JCdXU2NA?oc=5",
+   "d": 1770796800000,
+   "s": "Mint",
+   "c": "Merger / integration",
    "x": ""
   },
   {
