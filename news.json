@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-30T15:23:43.426Z",
+ "updated": "2026-12-30T21:29:54.546Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 81
   },
   {
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 79
+   "items": 81
   },
   {
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 79
+   "items": 81
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 81
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 79
+   "items": 81
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 79
+   "items": 92
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 237
+   "items": 243
   }
  ],
  "items": [
@@ -443,6 +443,14 @@
    "d": 1792566000000,
    "s": "Yahoo Finance",
    "c": "Acquisition / buy-out",
+   "x": ""
+  },
+  {
+   "t": "RBI Grants No Objection Certificate for REC-PFC Merger",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRzhXZk9yem5UaG03WTg2NmpyRXFkQmNCQXFIQ1plTEJ1UV9VZ1hteUtpdWpHbE81NThTUWpCVTNoQkFLMmpnTWcxaFRpV2UxWm9FV2RyUlVpTGlhQklwUGdEQ3NQQjhpRjFJbVB0R1ZJc2YwYmh1Uzh4RG9jN1dvaVM5aVk3bmtBR05lVDhqSElaRzB1dkNBcklHaHRzMENETVo1OEtFRVFmRzE3UG44RkM4N2hWWE40eWs4SzM5ZjY5SU5QOHc?oc=5",
+   "d": 1792220400000,
+   "s": "Finshots",
+   "c": "Merger / integration",
    "x": ""
   },
   {
