@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T08:42:04.644Z",
+ "updated": "2026-12-31T16:51:12.597Z",
  "sources": [
   {
    "name": "RBI",
    "ok": 2,
    "fail": 0,
-   "items": 83
+   "items": 82
   },
   {
    "name": "Bloomberg",
@@ -17,34 +17,50 @@
    "name": "Yahoo Finance",
    "ok": 1,
    "fail": 1,
-   "items": 83
+   "items": 81
   },
   {
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 82
+   "items": 81
   },
   {
    "name": "Mint",
    "ok": 2,
    "fail": 0,
-   "items": 82
+   "items": 81
   },
   {
    "name": "Finshots",
    "ok": 1,
    "fail": 0,
-   "items": 83
+   "items": 81
   },
   {
    "name": "Wider web",
    "ok": 3,
    "fail": 0,
-   "items": 247
+   "items": 243
   }
  ],
  "items": [
+  {
+   "t": "Sectoral Deployment of Credit by NBFC – November 2026",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298",
+   "d": 1798736400000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": "Data on sectoral deployment of credit by non-banking financial companies (NBFCs) for the month of November 2026, collected from major NBFCs and housing finance companies (HFCs), are set out in the Statement 1 . On a year-on-year (y-o-y) basis, NBFCs&rsquo; cre"
+  },
+  {
+   "t": "CCI clears merger of Home Credit India, TVS Housing Finance with TVS Credit",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGFZZWs5cXBSM3d4QnVtTnBsaC1qc2VIZUJWRk5Jc2t6dkhjdVhSV0gzdE5RaGtlTmRpUlp5eEpuZ3F6U2tQLVBSLTFqNlZETjNRNnlpVm5jTFlUdVpOeDB2Q2lVTkRpR0lGWjZNWHVEb2toeVBOQXdTNEg3QnNGQjM4RENxckZRYkZaMXN1a1Z4Y0t1RDJDZW4yYlI4am0yak1PYk1oOE9SOGFfVmpfN1hreU5TUUtiQ3RzN0FNbFZLSTMzTWhhQ2JXVk1WV2J0T3kwQzF4TXFlUEXSAeABQVVfeXFMTlJmYUM1b2wwUU5xbXdNMkNENVBNWGJyMTltVXNoV3ZBdDN6bVBCSXFXODBtaFpVbjZtMkhyUUlDTWlhc3R1d2tVR2hJSXpFNGIwdFNyYXZEazIwRTc2dkdPVnRDeUVKZ2d4eFVfVl92UEg5a3d3Wjl1UmhWaG9DT1dNOVpVT0RFNk5kakE3WXlUZGFwMm41ZGxTU0JpRVc1ZmtVcGFRSlB0M3JVMlpfLXBySVByZFdpdXZ4c0JHWWoyZndKZC12S2NxY0F0dGdQTnpadVVwRExoSnl2anppTXM?oc=5",
+   "d": 1798716650000,
+   "s": "RBI",
+   "c": "RBI / regulatory",
+   "x": ""
+  },
   {
    "t": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
    "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
