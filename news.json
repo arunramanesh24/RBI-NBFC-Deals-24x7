@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:22:20.207Z",
+ "updated": "2027-01-01T02:56:53.851Z",
  "sources": [
   {
    "name": "RBI",
@@ -11,7 +11,7 @@
    "name": "Bloomberg",
    "ok": 1,
    "fail": 0,
-   "items": 80
+   "items": 79
   },
   {
    "name": "Yahoo Finance",
@@ -23,7 +23,7 @@
    "name": "Moneycontrol",
    "ok": 2,
    "fail": 0,
-   "items": 80
+   "items": 93
   },
   {
    "name": "Mint",
